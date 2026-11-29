@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29 05:20:26",
+  "updatedAt": "2026-11-29 14:57:32",
   "news": [
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
@@ -619,6 +619,15 @@
     }
   ],
   "ecommerce": [
+    {
+      "title": "好消息，AI 可以替你打客服电话了；坏消息，电话那头也是 AI",
+      "content": "作者｜Lilyann\n编辑｜靖宇\n网上冲浪这么多年，你一定有过这样的经历：想取消一项自动续费，却怎么都找不到入口；明明是商家多扣了钱，申请退款却要层层转接；为了几十块钱，和客服解释半个小时，最后听到一句「非常抱歉，暂时无法为您处理」。\n钱不一定很多，但就是咽不下这口",
+      "link": "http://www.geekpark.net/news/374536",
+      "source": "极客公园",
+      "impact": "medium",
+      "impactText": "中",
+      "date": "2026-11-26"
+    },
     {
       "title": "淘宝AI导购助手升级，理解语音+图片复合需求",
       "content": "新版导购助手支持用户拍照找同款，语音描述需求并直接定位商品，转化率提升35%。",
