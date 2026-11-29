@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-11-29 14:57:32",
+  "updatedAt": "2026-11-29 22:03:17",
   "news": [
+    {
+      "title": "Whatever you do with AI, don’t use it to secretly record your dates",
+      "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
+      "link": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+      "source": "TechCrunch-AI",
+      "date": "2026-11-29",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
       "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
@@ -50,24 +59,6 @@
       "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
       "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
       "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "source": "TechCrunch-AI",
-      "date": "2026-11-25",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Anthropic’s Dario Amodei calls accusations of surrendering human control to AI ‘absurd’",
-      "summary": "Anthropic CEO Dario Amodei pushes back against rivals’ accusations that he favors surrendering human agency to AI, even as leading AI companies increa",
-      "link": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "source": "TechCrunch-AI",
-      "date": "2026-11-25",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Want to buy your kid an AI toy this Christmas? Not in New York",
-      "summary": "New York has banned AI chatbot toys for five years as new research from Common Sense Media reveals troubling safety failures, including exposure to in",
-      "link": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
       "source": "TechCrunch-AI",
       "date": "2026-11-25",
       "tag": "trend",
@@ -160,6 +151,15 @@
       "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
       "source": "MIT-Tech-Review",
       "date": "2026-11-26",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "How data centers are driving a US natural-gas boom",
+      "summary": "In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost",
+      "link": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
+      "source": "MIT-Tech-Review",
+      "date": "2026-11-25",
       "tag": "trend",
       "tagText": "资讯"
     },
