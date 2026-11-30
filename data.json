@@ -1,6 +1,33 @@
 {
-  "updatedAt": "2026-11-30 03:54:40",
+  "updatedAt": "2026-11-30 14:51:00",
   "news": [
+    {
+      "title": "This startup uses AI to predict building and bridge collapses from space",
+      "summary": "Caelus Space uses AI and satellite images to detect tiny structural shifts",
+      "link": "https://techcrunch.com/2026/11/30/this-startup-uses-ai-to-predict-building-and-bridge-collapses-from-space/",
+      "source": "TechCrunch-AI",
+      "date": "2026-11-30",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Next-gen CPU startup Nuvacore hits $2.2B valuation",
+      "summary": "The eight-months-old startup raised a $200 million Series A led by Coatue.",
+      "link": "https://techcrunch.com/2026/11/30/next-gen-cpu-startup-nuvacore-hits-2-2b-valuation/",
+      "source": "TechCrunch-AI",
+      "date": "2026-11-30",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "summary": "Microsoft and Google now have a new rival in the productivity space: On Monday, Amazon Web Services (AWS) announced updates to its agentic AI workspac",
+      "link": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+      "source": "TechCrunch-AI",
+      "date": "2026-11-30",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "Whatever you do with AI, don’t use it to secretly record your dates",
       "summary": "A hedge fund manager was so obsessed with optimizing his pursuit of romance that he secretly recorded his dates.",
@@ -47,20 +74,20 @@
       "tagText": "资讯"
     },
     {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all",
-      "link": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "source": "TechCrunch-AI",
-      "date": "2026-11-26",
+      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
+      "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may rep",
+      "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
+      "source": "Wired-AI",
+      "date": "2026-11-30",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work",
-      "summary": "OpenAI will introduce a single usage meter across ChatGPT as it combines the Chat and Work experiences.",
-      "link": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "source": "TechCrunch-AI",
-      "date": "2026-11-25",
+      "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
+      "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a worl",
+      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
+      "source": "Wired-AI",
+      "date": "2026-11-30",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -119,47 +146,20 @@
       "tagText": "资讯"
     },
     {
-      "title": "Jensen Huang Is Back as Nvidia CEO",
-      "summary": "The company’s board of directors has reinstated Huang a little more than a week after the CEO resigned amid allegations of multiple affairs, including",
-      "link": "https://www.wired.com/story/jensen-huang-is-back-as-nvidia-ceo/",
-      "source": "Wired-AI",
-      "date": "2026-11-23",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "The Download: Innovators Under 35 nominations are open, and a bionic window into the mind",
+      "title": "The Download: AI’s prediction revolution and Starlink’s Iran controversy",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
-      "link": "https://www.technologyreview.com/2026/11/27/1149960/the-download-the-download-innovators-under-35-nominations-bionic-hand/",
+      "link": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/",
       "source": "MIT-Tech-Review",
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "How cutting-edge prosthetics can help probe the human mind",
-      "summary": "Over the last few weeks, I’ve been talking to Alexander (Avi) Davidson. There are a lot of remarkable things about Avi. He sustained a horrific injury",
-      "link": "https://www.technologyreview.com/2026/11/27/1149946/cutting-edge-prosthetics-allow-researchers-to-probe-the-human-mind/",
+      "title": "Greater Zurich: A frontier lab for physical AI",
+      "summary": "Zurich-based startup Enact Intelligence recently closed a $30 million pre-seed round backed by AI pioneer Yann LeCun, Mistral CEO Arthur Mensch, and H",
+      "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
       "source": "MIT-Tech-Review",
-      "date": "2026-11-27",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "The Download: Better bionic hands and AI’s natural-gas boom",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
-      "link": "https://www.technologyreview.com/2026/11/26/1149934/the-download-better-bionic-hands-ai-natural-gas-boom/",
-      "source": "MIT-Tech-Review",
-      "date": "2026-11-26",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "How data centers are driving a US natural-gas boom",
-      "summary": "In May 2025, my colleague David Rotman wrote a feature story describing how AI could keep us dependent on natural gas. Just 18 months later, I’ve lost",
-      "link": "https://www.technologyreview.com/2026/11/25/1149836/data-centers-gas-power-plants/",
-      "source": "MIT-Tech-Review",
-      "date": "2026-11-25",
+      "date": "2026-11-30",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -620,13 +620,22 @@
   ],
   "ecommerce": [
     {
-      "title": "好消息，AI 可以替你打客服电话了；坏消息，电话那头也是 AI",
-      "content": "作者｜Lilyann\n编辑｜靖宇\n网上冲浪这么多年，你一定有过这样的经历：想取消一项自动续费，却怎么都找不到入口；明明是商家多扣了钱，申请退款却要层层转接；为了几十块钱，和客服解释半个小时，最后听到一句「非常抱歉，暂时无法为您处理」。\n钱不一定很多，但就是咽不下这口",
-      "link": "http://www.geekpark.net/news/374536",
-      "source": "极客公园",
+      "title": "Cross border done right: The payment infrastructure behind global retail growth",
+      "content": "Does your business have plans to enter new markets? Your domestic payment setup may not be ready.",
+      "link": "https://www.retaildive.com/spons/cross-border-done-right-the-payment-infrastructure-behind-global-retail-gr/875756/",
+      "source": "Retail-Dive",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-11-26"
+      "date": "2026-11-30"
+    },
+    {
+      "title": "The scarcity of quality: Why retailers are competing for the best mall locations",
+      "content": "The best mall locations are in high demand, and new space is hard to come by. Here&#39;s why the wait list is real.",
+      "link": "https://www.retaildive.com/spons/the-scarcity-of-quality-why-retailers-are-competing-for-the-best-mall-loca/875702/",
+      "source": "Retail-Dive",
+      "impact": "medium",
+      "impactText": "中",
+      "date": "2026-11-30"
     },
     {
       "title": "淘宝AI导购助手升级，理解语音+图片复合需求",
