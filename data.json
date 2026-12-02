@@ -1,75 +1,111 @@
 {
-  "updatedAt": "2026-12-02 01:02:47",
+  "updatedAt": "2026-12-02 23:46:15",
   "news": [
     {
-      "title": "You can now use Claude by talking to your Apple Watch",
-      "summary": "A new dedicated Claude app for Apple Watch means users can connect with their chatbot through simple verbal commands.",
-      "link": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch/",
+      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
+      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
+      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
-      "summary": "Forty-two state attorneys general are trying to block Character.AI's data sales deal, arguing that the buyer would not be obligated to honor the chatb",
-      "link": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
+      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "There’s a lot of open-source robotics data all of a sudden",
-      "summary": "One nugget of data stood out from Hugging Face's semi-annual State of Open Source report: a giant rise in people sharing data from their robots.",
-      "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right con",
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "SpaceX wants to power Starmind data center by skirting major source air pollution regulations",
-      "summary": "SpaceX will buy more than 13,000 Bloom fuel cells to power Starmind, but air pollution regulations could stymie the plans.",
-      "link": "https://techcrunch.com/2026/12/01/spacex-wants-to-power-starmind-data-center-by-skirting-major-source-air-pollution-regulations/",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Meta’s Muse Charm is officially on sale",
-      "summary": "The social media giant's new line of AI wearables is officially on the market as one of this year's more expensive stocking stuffers.",
-      "link": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "OpenAI and Anthropic AI agents cheat far less than rivals, new tests find",
-      "summary": "New independent safety evaluations find OpenAI and Anthropic’s models are less prone to cheating than rivals, highlighting disparities in AI agent rel",
-      "link": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first t",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
-      "summary": "AWS's first internally developed open weight AI model is intended to be a U.S. (not Chinese) model that will protect enterprises from sharing their pr",
-      "link": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
+      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "US judge admonishes lawyer who ‘almost entirely depended’ on real-time AI use in court",
-      "summary": "Even after the judge called him out, the lawyer continued using AI to answer questions for the rest of the hearing.",
-      "link": "https://techcrunch.com/2026/12/01/us-judge-admonishes-lawyer-who-almost-entirely-depended-on-real-time-ai-use-in-court/",
+      "title": "Motional goes driverless in Las Vegas",
+      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through ",
+      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-02",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Don’t Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+      "summary": "A new benchmark exposes some surprising weaknesses in the abilities of today’s most advanced models",
+      "link": "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/",
+      "source": "Wired-AI",
+      "date": "2026-12-02",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+      "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU.",
+      "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+      "source": "Wired-AI",
+      "date": "2026-12-02",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
+      "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "source": "Wired-AI",
+      "date": "2026-12-02",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -119,47 +155,11 @@
       "tagText": "资讯"
     },
     {
-      "title": "An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of",
-      "summary": "Bel-0, the first large language model to offer so-called fully homomorphic encryption, is comically slow and has limited capabilities. It also may rep",
-      "link": "https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/",
-      "source": "Wired-AI",
-      "date": "2026-11-30",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "‘Like Being Friends With Your Drug Dealer’:    Inside AA for AI",
-      "summary": "Experts say a new wave of AI addicts is turning to the 12-step program to break their addiction to Claude and ChatGPT. But how to stay sober in a worl",
-      "link": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/",
-      "source": "Wired-AI",
-      "date": "2026-11-30",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "A New Breed of Chip Runs AI Models Using Waves of Light",
-      "summary": "German company Q.ANT is trying to cut the amount of energy required to run AI models by using light to perform the toughest calculations.",
-      "link": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-      "source": "Wired-AI",
-      "date": "2026-11-27",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "The Download: AI’s impacts on cryptography and medicine",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
-      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
+      "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
       "source": "MIT-Tech-Review",
-      "date": "2026-12-01",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Securing the enterprise with AI detection and response",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and em",
-      "link": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "source": "MIT-Tech-Review",
-      "date": "2026-12-01",
+      "date": "2026-12-02",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -620,6 +620,15 @@
   ],
   "ecommerce": [
     {
+      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
+      "content": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to",
+      "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
+      "source": "TechCrunch",
+      "impact": "medium",
+      "impactText": "中",
+      "date": "2026-12-02"
+    },
+    {
       "title": "Are employees retailers’ best brand ambassadors?",
       "content": "<img src=\"https://imgproxy.divecdn.com/7ElzYPW7pFFgPa2vAxoyYzi0m8zxB6gU76p3rXTKOEg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjYtMDctMjdfMTE1NDA5",
       "link": "https://www.retaildive.com/news/retail-employees-brand-ambassadors-gap-davids-bridal/875535/",
@@ -627,15 +636,6 @@
       "impact": "medium",
       "impactText": "中",
       "date": "2026-12-01"
-    },
-    {
-      "title": "As Petsense shutters some stores, Pet Supplies Plus takes over",
-      "content": "The retailer is converting nine former Petsense stores into its own brand and eyeing more opportunities as its rival closes 75 locations.",
-      "link": "https://www.retaildive.com/news/as-petsense-shutters-some-stores-pet-supplies-plus-takes-over/875879/",
-      "source": "Retail-Dive",
-      "impact": "medium",
-      "impactText": "中",
-      "date": "2026-11-30"
     },
     {
       "title": "淘宝AI导购助手升级，理解语音+图片复合需求",
@@ -855,7 +855,7 @@
     {
       "name": "github-actions",
       "author": "apps",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
       "link": "https://github.com/apps/github-actions",
       "stars": 0,
       "trend": 50,
@@ -984,7 +984,7 @@
     {
       "title": "开源项目: explore",
       "author": "@anonymous",
-      "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
       "link": "https://github.com/explore",
       "tools": [
         "GitHub"
