@@ -1,84 +1,111 @@
 {
-  "updatedAt": "2026-12-02 23:46:15",
+  "updatedAt": "2026-12-03 23:28:27",
   "news": [
     {
-      "title": "Bernie Sanders declares AI a ‘national emergency’ and calls upon Congress to ‘prevent a catastrophe for humanity’",
-      "summary": "The Senator's warning comes at a time when AI is front-of-mind on Capitol Hill as Nvidia CEO Jensen Huang testifies before various legislators.",
-      "link": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity/",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
-      "summary": "The cyberattack targeting Perplexity was carried out using an open source harness called Cairn, similar to the widely used Artex hacking tool.",
-      "link": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
-      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right con",
-      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
-      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says.",
-      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior empl",
+      "link": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
-      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots.",
-      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipme",
+      "link": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "AWS is making Anthropic Claude available on-premises for the first time",
-      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customers' data centers for the first t",
-      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "summary": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
+      "link": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Ambani’s Jio takes aim at the US enterprise AI market in $480M venture with Accenture",
-      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them.",
-      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Motional goes driverless in Las Vegas",
-      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through ",
-      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "title": "Amid reorganization, Automattic buys an AI design tool for WordPress",
+      "summary": "Miles is a design tool made by Andy Peatling, whose previous startup BuddyPress was also acquired by Automattic.",
+      "link": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
-      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic, and OpenAI on AI agent research.",
-      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
+      "link": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+      "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "source": "Wired-AI",
+      "date": "2026-12-03",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+      "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is alr",
+      "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+      "source": "Wired-AI",
+      "date": "2026-12-03",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
+      "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
+      "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+      "source": "Wired-AI",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -137,38 +164,11 @@
       "tagText": "资讯"
     },
     {
-      "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
-      "summary": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried",
-      "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
-      "source": "Wired-AI",
-      "date": "2026-12-01",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Relax, Anthropic Probably Didn’t Break Encryption. But It Could Pose a Post-Quantum Threat",
-      "summary": "Despite doomsday rumors, Anthropic’s forthcoming research appears to affect the systems that could power post-quantum cryptography—not the encryption ",
-      "link": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/",
-      "source": "Wired-AI",
-      "date": "2026-11-30",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
-      "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
-      "source": "MIT-Tech-Review",
-      "date": "2026-12-02",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
       "title": "OpenAI发布o3推理模型，数学/代码能力达新高",
       "summary": "o3在国际数学奥林匹克测试中近满分，代码能力超越99%程序员，推理成本较o1降低90%。",
       "link": "https://openai.com/o3",
       "source": "量子位",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "hot",
       "tagText": "热点"
     },
@@ -177,7 +177,7 @@
       "summary": "谷歌将实时多模态AI助手集成进Pixel设备和智能眼镜，支持持续感知周围环境并主动提醒。",
       "link": "https://io.google.com/",
       "source": "机器之心",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "hot",
       "tagText": "热点"
     },
@@ -186,7 +186,7 @@
       "summary": "Amazon领投，Anthropic将资金用于训练下一代Claude模型和扩大算力储备。",
       "link": "https://www.anthropic.com/",
       "source": "新智元",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "hot",
       "tagText": "热点"
     },
@@ -195,7 +195,7 @@
       "summary": "深度求索开源6710亿参数混合专家模型，推理成本极低，迅速在GitHub获得数万star。",
       "link": "https://chat.deepseek.com/",
       "source": "晚点LatePost",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "hot",
       "tagText": "热点"
     },
@@ -204,7 +204,7 @@
       "summary": "Operator能够自主浏览网页、填写表单、下单购物，成为首个真正可用的通用网页Agent。",
       "link": "https://openai.com/",
       "source": "暗涌Waves",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "趋势"
     },
@@ -213,7 +213,7 @@
       "summary": "AI搜索引擎月活超1亿，日查询量突破5亿，已开始冲击谷歌搜索市场份额。",
       "link": "https://www.perplexity.ai/",
       "source": "Founder Park",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "hot",
       "tagText": "热点"
     },
@@ -222,7 +222,7 @@
       "summary": "Cursor年经常性收入突破1亿美元，成为史上最快达成该里程碑的开发工具。",
       "link": "https://cursor.com/",
       "source": "特工宇宙",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "hot",
       "tagText": "热点"
     },
@@ -231,7 +231,7 @@
       "summary": "谷歌Gemini 2.5 Pro在编程、推理和长文本理解三个维度全面领先，Blind竞技场排名第一。",
       "link": "https://gemini.google.com/",
       "source": "机器之心",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "趋势"
     },
@@ -240,7 +240,7 @@
       "summary": "阿里发布2350亿参数旗舰模型，支持思考模式切换，多项评测超越GPT-4o。",
       "link": "https://chat.qwen.ai/",
       "source": "量子位",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "趋势"
     },
@@ -249,7 +249,7 @@
       "summary": "Grok 3接入X平台实时数据，推理能力大幅提升，支持深度思考模式和图像理解。",
       "link": "https://grok.x.ai/",
       "source": "晚点LatePost",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "趋势"
     },
@@ -258,7 +258,7 @@
       "summary": "Gen-4可跨场景保持人物/道具外观一致，解决了AI视频生成的核心痛点。",
       "link": "https://runwayml.com/",
       "source": "新智元",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "趋势"
     },
@@ -267,7 +267,7 @@
       "summary": "2026年Q1 AI Agent领域融资超200亿美元，Coze、Dify、AutoGen等平台均完成重要融资。",
       "link": "https://www.geekpark.net/",
       "source": "极客公园",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "tag": "trend",
       "tagText": "趋势"
     }
@@ -620,22 +620,22 @@
   ],
   "ecommerce": [
     {
-      "title": "Apple’s rocky iPhone Duo rollout continues with screen shortage at retail stores",
-      "content": "The iPhone Duo's launch hasn't always been smooth, and a reported shortage of replacement parts for phones with cracked screens is the latest hiccup. Still, the Duo is a huge seller, and continues to",
-      "link": "https://techcrunch.com/2026/12/02/apples-rocky-iphone-duo-rollout-continues-with-screen-shortage-at-retail-stores/",
-      "source": "TechCrunch",
+      "title": "拼多多「免费送货入村」满一年 乡村市场投入初见成效",
+      "content": "作",
+      "link": "http://www.geekpark.net/news/374869",
+      "source": "极客公园",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
-      "title": "Are employees retailers’ best brand ambassadors?",
-      "content": "<img src=\"https://imgproxy.divecdn.com/7ElzYPW7pFFgPa2vAxoyYzi0m8zxB6gU76p3rXTKOEg/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9TY3JlZW5zaG90XzIwMjYtMDctMjdfMTE1NDA5",
-      "link": "https://www.retaildive.com/news/retail-employees-brand-ambassadors-gap-davids-bridal/875535/",
+      "title": "AI power shoppers will remain scant in 2027, but that’s not stopping retailers",
+      "content": "<img src=\"https://imgproxy.divecdn.com/yZh0D1pxWk0mwa9cc3JvuiOirUlu_2nyLpSK-shhUiY/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTk1MDQ1MjA3LmpwZw==",
+      "link": "https://www.retaildive.com/news/ai-power-shoppers-retail-strategy/876178/",
       "source": "Retail-Dive",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-01"
+      "date": "2026-12-03"
     },
     {
       "title": "淘宝AI导购助手升级，理解语音+图片复合需求",
@@ -644,7 +644,7 @@
       "source": "36Kr",
       "impact": "high",
       "impactText": "高",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "京东言犀大模型客服覆盖全品类，问题解决率92%",
@@ -653,7 +653,7 @@
       "source": "京东",
       "impact": "high",
       "impactText": "高",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "拼多多AI商品描述自动生成，商家效率提升10倍",
@@ -662,7 +662,7 @@
       "source": "36Kr",
       "impact": "high",
       "impactText": "高",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "TikTok Shop AI选品系统全球上线",
@@ -671,7 +671,7 @@
       "source": "TechCrunch",
       "impact": "high",
       "impactText": "高",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "Shopify AI建站+运营一键通：从选品到广告全自动",
@@ -680,7 +680,7 @@
       "source": "TechCrunch",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "SHEIN AI设计系统：7天从趋势到上架",
@@ -689,7 +689,7 @@
       "source": "36Kr",
       "impact": "high",
       "impactText": "高",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "亚马逊AI定价系统：实时竞争对手监控+自动调价",
@@ -698,7 +698,7 @@
       "source": "TechCrunch",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "抖音AI直播间：数字人主播全天无休带货",
@@ -707,7 +707,7 @@
       "source": "36Kr",
       "impact": "high",
       "impactText": "高",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "Temu AI供应链优化：海外仓备货准确率提升60%",
@@ -716,7 +716,7 @@
       "source": "36Kr",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "微信小店AI推荐算法升级，私域转化率翻番",
@@ -725,7 +725,7 @@
       "source": "极客公园",
       "impact": "high",
       "impactText": "高",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "跨境卖家AI客服工具：支持40+语言实时翻译",
@@ -734,7 +734,7 @@
       "source": "TechCrunch",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "天猫AI主图生成：上新效率提升5倍",
@@ -743,7 +743,7 @@
       "source": "36Kr",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "小红书AI种草内容审核：违规率降至0.1%",
@@ -752,7 +752,7 @@
       "source": "极客公园",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "eBay AI鉴定系统：二手商品真伪识别准确率99%",
@@ -761,7 +761,7 @@
       "source": "TechCrunch",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "唯品会AI个性化专场：精准匹配打折商品与用户喜好",
@@ -770,7 +770,7 @@
       "source": "36Kr",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     }
   ],
   "github": [
@@ -787,7 +787,7 @@
           "name": "Agent"
         }
       ],
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "name": "developers",
@@ -802,7 +802,7 @@
           "name": "Agent"
         }
       ],
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "name": "plannotator",
@@ -817,7 +817,7 @@
           "name": "Agent"
         }
       ],
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "name": "stitch-skills",
@@ -832,7 +832,7 @@
           "name": "Agent"
         }
       ],
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "name": "modern-web-guidance-src",
@@ -850,7 +850,7 @@
           "name": "LLM"
         }
       ],
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "name": "github-actions",
@@ -865,7 +865,7 @@
           "name": "Agent"
         }
       ],
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "name": "nod",
@@ -880,7 +880,7 @@
           "name": "Agent"
         }
       ],
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "name": "last30days-skill",
@@ -895,7 +895,7 @@
           "name": "Agent"
         }
       ],
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "name": "dependabot",
@@ -910,7 +910,7 @@
           "name": "Agent"
         }
       ],
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "name": "dependabot",
@@ -925,7 +925,7 @@
           "name": "AI"
         }
       ],
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "name": "claude-trading-skills",
@@ -940,7 +940,7 @@
           "name": "Agent"
         }
       ],
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "name": "dependabot",
@@ -955,7 +955,7 @@
           "name": "Agent"
         }
       ],
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     }
   ],
   "agents": [
@@ -968,7 +968,7 @@
         "GitHub"
       ],
       "likes": 2325,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "开源项目: manifest.json",
@@ -979,7 +979,7 @@
         "GitHub"
       ],
       "likes": 4324,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "开源项目: explore",
@@ -990,7 +990,7 @@
         "GitHub"
       ],
       "likes": 3045,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "开源项目: topics",
@@ -1001,7 +1001,7 @@
         "GitHub"
       ],
       "likes": 1697,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "开源项目: collections",
@@ -1012,7 +1012,7 @@
         "GitHub"
       ],
       "likes": 2046,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "开源项目: events",
@@ -1023,7 +1023,7 @@
         "GitHub"
       ],
       "likes": 2526,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "独立开发者用AI搭建自动化内容工厂",
@@ -1036,7 +1036,7 @@
         "Zapier"
       ],
       "likes": 2340,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "退休教师用AI创作儿童故事系列",
@@ -1049,7 +1049,7 @@
         "小红书"
       ],
       "likes": 5670,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "全职妈妈用AI开启副业月入2万",
@@ -1062,7 +1062,7 @@
         "1688"
       ],
       "likes": 8920,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "自由设计师的AI工作流完整分享",
@@ -1075,7 +1075,7 @@
         "Figma AI"
       ],
       "likes": 3120,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "乡村教师搭建AI英语陪练系统",
@@ -1088,7 +1088,7 @@
         "TTS"
       ],
       "likes": 15600,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "律师打造合同审查AI助手，效率提升10倍",
@@ -1101,7 +1101,7 @@
         "RAG"
       ],
       "likes": 4560,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "中学老师用AI批改作文，从4小时到20分钟",
@@ -1114,7 +1114,7 @@
         "Python"
       ],
       "likes": 7830,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "地方创业者用AI做非遗文创，登上央视",
@@ -1127,7 +1127,7 @@
         "淘宝"
       ],
       "likes": 12400,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "保险代理人打造AI客户服务助手",
@@ -1140,7 +1140,7 @@
         "微信"
       ],
       "likes": 2890,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "农村电商创业者AI选品系统月销百万",
@@ -1153,7 +1153,7 @@
         "1688"
       ],
       "likes": 9600,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "医生用AI整理患者随访记录",
@@ -1166,7 +1166,7 @@
         "Excel"
       ],
       "likes": 5210,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "婚庆公司AI策划：从5小时到30分钟",
@@ -1179,7 +1179,7 @@
         "Canva"
       ],
       "likes": 4100,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "编剧用AI预研剧本：6个月工作量缩至2周",
@@ -1192,7 +1192,7 @@
         "Notion"
       ],
       "likes": 3780,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     },
     {
       "title": "财务顾问搭建AI报表分析助手",
@@ -1205,7 +1205,7 @@
         "Python"
       ],
       "likes": 6300,
-      "date": "2026-12-02"
+      "date": "2026-12-03"
     }
   ],
   "personalization": {
