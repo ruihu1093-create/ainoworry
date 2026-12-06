@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-06 11:24:37",
+  "updatedAt": "2026-12-06 19:48:14",
   "news": [
+    {
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-06",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
       "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
@@ -61,6 +70,15 @@
       "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
       "source": "TechCrunch-AI",
       "date": "2026-12-04",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and",
+      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "source": "Wired-AI",
+      "date": "2026-12-06",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -137,27 +155,9 @@
       "tagText": "资讯"
     },
     {
-      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
-      "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control.",
-      "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
-      "source": "Wired-AI",
-      "date": "2026-12-02",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
       "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
-      "source": "MIT-Tech-Review",
-      "date": "2026-12-04",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Here’s how AI is hijacking the drug industry from the inside",
-      "summary": "In the film Captain Phillips with Tom Hanks, a hungry-looking pirate boards a cargo ship and delivers the memorable, and menacing, line: “I am the cap",
-      "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
       "source": "MIT-Tech-Review",
       "date": "2026-12-04",
       "tag": "trend",
@@ -619,6 +619,24 @@
     }
   ],
   "ecommerce": [
+    {
+      "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
+      "content": "作",
+      "link": "http://www.geekpark.net/news/374937",
+      "source": "极客公园",
+      "impact": "medium",
+      "impactText": "中",
+      "date": "2026-12-05"
+    },
+    {
+      "title": "拼多多「免费送货入村」满一年 乡村市场投入初见成效",
+      "content": "作",
+      "link": "http://www.geekpark.net/news/374869",
+      "source": "极客公园",
+      "impact": "medium",
+      "impactText": "中",
+      "date": "2026-12-03"
+    },
     {
       "title": "Amazon retail division sees job cuts, again",
       "content": "<img src=\"https://imgproxy.divecdn.com/XoOTFOqh-obaDkFt81Hp0E-3u-PSCpJH_O39C__bhDc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNTIzNzIxMDY1LmpwZw==",
