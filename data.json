@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06 02:56:33",
+  "updatedAt": "2026-12-06 11:24:37",
   "news": [
     {
       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
@@ -620,24 +620,6 @@
   ],
   "ecommerce": [
     {
-      "title": "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云",
-      "content": "作",
-      "link": "http://www.geekpark.net/news/374937",
-      "source": "极客公园",
-      "impact": "medium",
-      "impactText": "中",
-      "date": "2026-12-05"
-    },
-    {
-      "title": "拼多多「免费送货入村」满一年 乡村市场投入初见成效",
-      "content": "作",
-      "link": "http://www.geekpark.net/news/374869",
-      "source": "极客公园",
-      "impact": "medium",
-      "impactText": "中",
-      "date": "2026-12-03"
-    },
-    {
       "title": "Amazon retail division sees job cuts, again",
       "content": "<img src=\"https://imgproxy.divecdn.com/XoOTFOqh-obaDkFt81Hp0E-3u-PSCpJH_O39C__bhDc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xNTIzNzIxMDY1LmpwZw==",
       "link": "https://www.retaildive.com/news/amazon-hundreds-job-cuts-retail-hr/876352/",
@@ -786,14 +768,14 @@
     {
       "name": "explore",
       "author": "sponsors",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "link": "https://github.com/sponsors/explore",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "LLM"
+          "name": "Agent"
         }
       ],
       "date": "2026-12-06"
@@ -801,14 +783,14 @@
     {
       "name": "developers",
       "author": "trending",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "link": "https://github.com/trending/developers",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "Agent"
+          "name": "LLM"
         }
       ],
       "date": "2026-12-06"
@@ -829,10 +811,40 @@
       "date": "2026-12-06"
     },
     {
-      "name": "heretic",
-      "author": "p-e-w",
+      "name": "VoltAgent",
+      "author": "sponsors",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "link": "https://github.com/p-e-w/heretic",
+      "link": "https://github.com/sponsors/VoltAgent",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "name": "awesome-design-md",
+      "author": "VoltAgent",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "link": "https://github.com/VoltAgent/awesome-design-md",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "name": "dependabot",
+      "author": "apps",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "link": "https://github.com/apps/dependabot",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -859,70 +871,10 @@
       "date": "2026-12-06"
     },
     {
-      "name": "VoltAgent",
-      "author": "sponsors",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "link": "https://github.com/sponsors/VoltAgent",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-06"
-    },
-    {
-      "name": "awesome-design-md",
-      "author": "VoltAgent",
+      "name": "autoclip",
+      "author": "zhouxiaoka",
       "description": "An agentic skills framework &amp; software development methodology that works.",
-      "link": "https://github.com/VoltAgent/awesome-design-md",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-06"
-    },
-    {
-      "name": "last30days-skill",
-      "author": "mvanhorn",
-      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "link": "https://github.com/mvanhorn/last30days-skill",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-06"
-    },
-    {
-      "name": "dependabot",
-      "author": "apps",
-      "description": "Multiplayer agent harness for teams",
-      "link": "https://github.com/apps/dependabot",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-06"
-    },
-    {
-      "name": "diagram-design",
-      "author": "cathrynlavery",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "link": "https://github.com/cathrynlavery/diagram-design",
+      "link": "https://github.com/zhouxiaoka/autoclip",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -936,14 +888,29 @@
     {
       "name": "orca",
       "author": "stablyai",
-      "description": "GitHub热门AI项目，本周获得大量关注",
+      "description": "Multiplayer agent harness for teams",
       "link": "https://github.com/stablyai/orca",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "AI"
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-06"
+    },
+    {
+      "name": "Claude-BugHunter",
+      "author": "elementalsouls",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "link": "https://github.com/elementalsouls/Claude-BugHunter",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
         }
       ],
       "date": "2026-12-06"
@@ -1194,13 +1161,32 @@
       ],
       "icon": "🦙",
       "date": "2026-12-06"
+    },
+    {
+      "name": "openai-cookbook",
+      "author": "openai",
+      "description": "OpenAI官方示例和最佳实践，涵盖各类API用法和Prompt工程技巧",
+      "link": "https://github.com/openai/openai-cookbook",
+      "stars": 60000,
+      "trend": 400,
+      "forks": 9700,
+      "tags": [
+        {
+          "name": "LLM"
+        },
+        {
+          "name": "Prompt"
+        }
+      ],
+      "icon": "📖",
+      "date": "2026-12-06"
     }
   ],
   "agents": [
     {
       "title": "开源项目: opensearch.xml",
       "author": "@anonymous",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "link": "https://github.com/opensearch.xml",
       "tools": [
         "GitHub"
@@ -1211,7 +1197,7 @@
     {
       "title": "开源项目: manifest.json",
       "author": "@anonymous",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "link": "https://github.com/manifest.json",
       "tools": [
         "GitHub"
@@ -1220,36 +1206,36 @@
       "date": "2026-12-06"
     },
     {
-      "title": "开源项目: explore",
-      "author": "@anonymous",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "link": "https://github.com/explore",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 3045,
-      "date": "2026-12-06"
-    },
-    {
-      "title": "开源项目: topics",
-      "author": "@anonymous",
-      "description": "An agentic skills framework &amp; software development methodology that works.",
-      "link": "https://github.com/topics",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 1697,
-      "date": "2026-12-06"
-    },
-    {
       "title": "开源项目: collections",
       "author": "@anonymous",
-      "description": "Multiplayer agent harness for teams",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No",
       "link": "https://github.com/collections",
       "tools": [
         "GitHub"
       ],
       "likes": 2046,
+      "date": "2026-12-06"
+    },
+    {
+      "title": "开源项目: events",
+      "author": "@anonymous",
+      "description": "An agentic skills framework &amp; software development methodology that works.",
+      "link": "https://github.com/events",
+      "tools": [
+        "GitHub"
+      ],
+      "likes": 2526,
+      "date": "2026-12-06"
+    },
+    {
+      "title": "开源项目: explore",
+      "author": "@sponsors",
+      "description": "Multiplayer agent harness for teams",
+      "link": "https://github.com/sponsors/explore",
+      "tools": [
+        "GitHub"
+      ],
+      "likes": 7510,
       "date": "2026-12-06"
     },
     {
