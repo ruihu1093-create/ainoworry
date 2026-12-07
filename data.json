@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07 01:41:49",
+  "updatedAt": "2026-12-07 10:55:09",
   "news": [
     {
       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
@@ -627,6 +627,24 @@
       "impact": "medium",
       "impactText": "中",
       "date": "2026-12-05"
+    },
+    {
+      "title": "The permitting maze behind EV charging rollouts: What retailers need to know before breaking ground",
+      "content": "Four property types are ready for EV chargers now. Utility capacity is where to start.",
+      "link": "https://www.retaildive.com/spons/the-permitting-maze-behind-ev-charging-rollouts-what-retailers-need-to-kno/874159/",
+      "source": "Retail-Dive",
+      "impact": "medium",
+      "impactText": "中",
+      "date": "2026-12-07"
+    },
+    {
+      "title": "Why retail is positioned to win the flexible credential opportunity",
+      "content": "Shoppers juggle debit, credit and BNPL. Here&rsquo;s why retail is poised to win with one flexible card.",
+      "link": "https://www.retaildive.com/spons/why-retail-is-positioned-to-win-the-flexible-credential-opportunity-2/876465/",
+      "source": "Retail-Dive",
+      "impact": "medium",
+      "impactText": "中",
+      "date": "2026-12-07"
     },
     {
       "title": "Amazon retail division sees job cuts, again",
