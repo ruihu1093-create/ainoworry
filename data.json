@@ -1,57 +1,102 @@
 {
-  "updatedAt": "2026-12-09 07:35:27",
+  "updatedAt": "2026-12-09 23:01:35",
   "news": [
     {
-      "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
-      "summary": "Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't u",
-      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "summary": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the",
-      "link": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "summary": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spen",
+      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Quiver debuts a newsreader that uses AI to organize articles by topic",
-      "summary": "Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.",
-      "link": "https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "summary": "Anthropic is also releasing a curated page of public artifacts.",
+      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Canva launches Cora, a new AI assistant, after layoffs and slowing growth",
-      "summary": "Canva is hoping to attract more users with its Cora assistant after growth slowdown",
-      "link": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to ",
+      "link": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Nori launches an AI agent to help families manage their everyday lives",
-      "summary": "SuperNori can plan meals, order groceries, make phone calls, organize family documents, and more.",
-      "link": "https://techcrunch.com/2026/12/08/nori-launches-an-ai-agent-to-help-families-manage-their-everyday-lives/",
+      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
       "source": "TechCrunch-AI",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-09",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+      "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO",
+      "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "source": "Wired-AI",
+      "date": "2026-12-09",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
+      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "source": "Wired-AI",
+      "date": "2026-12-09",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+      "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in ou",
+      "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+      "source": "Wired-AI",
+      "date": "2026-12-09",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
+      "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign ",
+      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
+      "source": "Wired-AI",
+      "date": "2026-12-09",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -101,65 +146,20 @@
       "tagText": "资讯"
     },
     {
-      "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-      "summary": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
-      "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
-      "source": "Wired-AI",
-      "date": "2026-12-04",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Jensen Huang’s Story Keeps Changing",
-      "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
-      "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
-      "source": "Wired-AI",
-      "date": "2026-12-03",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
-      "summary": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is alr",
-      "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
-      "source": "Wired-AI",
-      "date": "2026-12-03",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "New Human Rights Complaint Targets OpenAI’s Emissions",
-      "summary": "A complaint filed to the United Nations includes an estimate that OpenAI could be responsible for a medium-size country’s level of emissions by 2030.",
-      "link": "https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
-      "source": "Wired-AI",
-      "date": "2026-12-03",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previou",
-      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, i",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
       "source": "MIT-Tech-Review",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "The Download: The retro tech revival and AI’s communication problem",
+      "title": "The Download: AI maps the world, and reverse game theory",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
-      "link": "https://www.technologyreview.com/2026/12/08/1151583/the-download-the-download-retro-tech-ai-cryptography-communication/",
+      "link": "https://www.technologyreview.com/2026/12/09/1151930/the-download-pokemon-go-ai-map-reverse-game-theory/",
       "source": "MIT-Tech-Review",
-      "date": "2026-12-08",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Why nostalgia and retro tech went mainstream this year",
-      "summary": "Kari Lawler isn’t your typical twentysomething. Talk of the latest smartphone is not her vibe. But mention the Commodore Amiga A500, a computer releas",
-      "link": "https://www.technologyreview.com/2026/12/08/1150606/nostalgia-retro-tech-mainstream/",
-      "source": "MIT-Tech-Review",
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -620,15 +620,6 @@
   ],
   "ecommerce": [
     {
-      "title": "All Children’s Place stores to close despite $31M bid",
-      "content": "As part of the retailer&rsquo;s bankruptcy, its largest shareholder has offered cash for its intellectual property but not its operations.",
-      "link": "https://www.retaildive.com/news/childrens-place-stores-close-despite-bankruptcy-bid/876541/",
-      "source": "Retail-Dive",
-      "impact": "medium",
-      "impactText": "中",
-      "date": "2026-12-07"
-    },
-    {
       "title": "淘宝AI导购助手升级，理解语音+图片复合需求",
       "content": "新版导购助手支持用户拍照找同款，语音描述需求并直接定位商品，转化率提升35%。",
       "link": "https://36kr.com/",
@@ -766,10 +757,10 @@
   ],
   "github": [
     {
-      "name": "explore",
-      "author": "sponsors",
+      "name": "developers",
+      "author": "trending",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "link": "https://github.com/sponsors/explore",
+      "link": "https://github.com/trending/developers",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -781,16 +772,16 @@
       "date": "2026-12-09"
     },
     {
-      "name": "developers",
-      "author": "trending",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
-      "link": "https://github.com/trending/developers",
+      "name": "openui",
+      "author": "thesysdev",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "link": "https://github.com/thesysdev/openui",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "LLM"
+          "name": "AI"
         }
       ],
       "date": "2026-12-09"
@@ -813,7 +804,7 @@
     {
       "name": "awesome-design-md",
       "author": "VoltAgent",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "link": "https://github.com/VoltAgent/awesome-design-md",
       "stars": 0,
       "trend": 50,
@@ -826,69 +817,9 @@
       "date": "2026-12-09"
     },
     {
-      "name": "formal-math",
-      "author": "anthropics",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "link": "https://github.com/anthropics/formal-math",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "name": "dependabot",
-      "author": "apps",
-      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "link": "https://github.com/apps/dependabot",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "LLM"
-        }
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "name": "jesdga95",
-      "author": "sponsors",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
-      "link": "https://github.com/sponsors/jesdga95",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "name": "orca",
-      "author": "stablyai",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
-      "link": "https://github.com/stablyai/orca",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-09"
-    },
-    {
       "name": "magnitude",
       "author": "magnitudedev",
-      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "link": "https://github.com/magnitudedev/magnitude",
       "stars": 0,
       "trend": 50,
@@ -903,8 +834,68 @@
     {
       "name": "github-actions",
       "author": "apps",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
       "link": "https://github.com/apps/github-actions",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "LLM"
+        }
+      ],
+      "date": "2026-12-09"
+    },
+    {
+      "name": "basalt",
+      "author": "jesdga95",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "link": "https://github.com/jesdga95/basalt",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Niko1221",
+      "author": "sponsors",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "link": "https://github.com/sponsors/Niko1221",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-09"
+    },
+    {
+      "name": "Strata",
+      "author": "Niko1221",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "link": "https://github.com/Niko1221/Strata",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-09"
+    },
+    {
+      "name": "orca",
+      "author": "stablyai",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
+      "link": "https://github.com/stablyai/orca",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -918,7 +909,7 @@
     {
       "name": "omlx",
       "author": "jundot",
-      "description": "GitHub热门AI项目，本周获得大量关注",
+      "description": "A guide on how to use the Figma MCP server",
       "link": "https://github.com/jundot/omlx",
       "stars": 0,
       "trend": 50,
@@ -931,16 +922,16 @@
       "date": "2026-12-09"
     },
     {
-      "name": "dependabot",
+      "name": "github-actions",
       "author": "apps",
-      "description": "GitHub热门AI项目，本周获得大量关注",
-      "link": "https://github.com/apps/dependabot",
+      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+      "link": "https://github.com/apps/github-actions",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "AI"
+          "name": "Agent"
         }
       ],
       "date": "2026-12-09"
@@ -948,25 +939,25 @@
   ],
   "agents": [
     {
-      "title": "开源项目: opensearch.xml",
-      "author": "@anonymous",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "link": "https://github.com/opensearch.xml",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 2325,
-      "date": "2026-12-09"
-    },
-    {
       "title": "开源项目: manifest.json",
       "author": "@anonymous",
-      "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "link": "https://github.com/manifest.json",
       "tools": [
         "GitHub"
       ],
       "likes": 4324,
+      "date": "2026-12-09"
+    },
+    {
+      "title": "开源项目: explore",
+      "author": "@anonymous",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "link": "https://github.com/explore",
+      "tools": [
+        "GitHub"
+      ],
+      "likes": 3045,
       "date": "2026-12-09"
     },
     {
@@ -982,14 +973,25 @@
       "date": "2026-12-09"
     },
     {
-      "title": "开源项目: events",
+      "title": "开源项目: collections",
       "author": "@anonymous",
-      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping &amp; MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动",
-      "link": "https://github.com/events",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "link": "https://github.com/collections",
       "tools": [
         "GitHub"
       ],
-      "likes": 2526,
+      "likes": 2046,
+      "date": "2026-12-09"
+    },
+    {
+      "title": "开源项目: explore",
+      "author": "@sponsors",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "link": "https://github.com/sponsors/explore",
+      "tools": [
+        "GitHub"
+      ],
+      "likes": 7510,
       "date": "2026-12-09"
     },
     {
@@ -1185,19 +1187,6 @@
         "剪映"
       ],
       "likes": 18500,
-      "date": "2026-12-09"
-    },
-    {
-      "title": "餐厅老板AI菜单设计+营销一体化",
-      "author": "@小厨房大梦想",
-      "description": "用AI分析客户评价优化菜品组合，同时生成小红书种草文案和抖音脚本，翻台率提升40%。",
-      "link": "https://chatgpt.com/",
-      "tools": [
-        "ChatGPT",
-        "豆包",
-        "美团"
-      ],
-      "likes": 2650,
       "date": "2026-12-09"
     }
   ],
