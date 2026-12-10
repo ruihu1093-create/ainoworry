@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-09 23:01:35",
+  "updatedAt": "2026-12-10 12:44:47",
   "news": [
+    {
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-10",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
       "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company",
@@ -47,20 +56,11 @@
       "tagText": "资讯"
     },
     {
-      "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
-      "link": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-09",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
-      "summary": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
-      "link": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-09",
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "summary": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to ",
+      "link": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "source": "Wired-AI",
+      "date": "2026-12-10",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -137,15 +137,6 @@
       "tagText": "资讯"
     },
     {
-      "title": "AI Kids Toys Are Close to Extinction This Christmas",
-      "summary": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
-      "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
-      "source": "Wired-AI",
-      "date": "2026-12-04",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
       "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
       "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, i",
       "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
@@ -164,11 +155,20 @@
       "tagText": "资讯"
     },
     {
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "summary": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previou",
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "source": "MIT-Tech-Review",
+      "date": "2026-12-08",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
       "title": "OpenAI发布o3推理模型，数学/代码能力达新高",
       "summary": "o3在国际数学奥林匹克测试中近满分，代码能力超越99%程序员，推理成本较o1降低90%。",
       "link": "https://openai.com/o3",
       "source": "量子位",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tag": "hot",
       "tagText": "热点"
     },
@@ -177,7 +177,7 @@
       "summary": "谷歌将实时多模态AI助手集成进Pixel设备和智能眼镜，支持持续感知周围环境并主动提醒。",
       "link": "https://io.google.com/",
       "source": "机器之心",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tag": "hot",
       "tagText": "热点"
     },
@@ -186,7 +186,7 @@
       "summary": "Amazon领投，Anthropic将资金用于训练下一代Claude模型和扩大算力储备。",
       "link": "https://www.anthropic.com/",
       "source": "新智元",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tag": "hot",
       "tagText": "热点"
     },
@@ -195,7 +195,7 @@
       "summary": "深度求索开源6710亿参数混合专家模型，推理成本极低，迅速在GitHub获得数万star。",
       "link": "https://chat.deepseek.com/",
       "source": "晚点LatePost",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tag": "hot",
       "tagText": "热点"
     },
@@ -204,7 +204,7 @@
       "summary": "Operator能够自主浏览网页、填写表单、下单购物，成为首个真正可用的通用网页Agent。",
       "link": "https://openai.com/",
       "source": "暗涌Waves",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tag": "trend",
       "tagText": "趋势"
     },
@@ -213,7 +213,7 @@
       "summary": "AI搜索引擎月活超1亿，日查询量突破5亿，已开始冲击谷歌搜索市场份额。",
       "link": "https://www.perplexity.ai/",
       "source": "Founder Park",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tag": "hot",
       "tagText": "热点"
     },
@@ -222,7 +222,7 @@
       "summary": "Cursor年经常性收入突破1亿美元，成为史上最快达成该里程碑的开发工具。",
       "link": "https://cursor.com/",
       "source": "特工宇宙",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tag": "hot",
       "tagText": "热点"
     },
@@ -231,7 +231,7 @@
       "summary": "谷歌Gemini 2.5 Pro在编程、推理和长文本理解三个维度全面领先，Blind竞技场排名第一。",
       "link": "https://gemini.google.com/",
       "source": "机器之心",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tag": "trend",
       "tagText": "趋势"
     },
@@ -240,7 +240,7 @@
       "summary": "阿里发布2350亿参数旗舰模型，支持思考模式切换，多项评测超越GPT-4o。",
       "link": "https://chat.qwen.ai/",
       "source": "量子位",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tag": "trend",
       "tagText": "趋势"
     },
@@ -249,7 +249,7 @@
       "summary": "Grok 3接入X平台实时数据，推理能力大幅提升，支持深度思考模式和图像理解。",
       "link": "https://grok.x.ai/",
       "source": "晚点LatePost",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tag": "trend",
       "tagText": "趋势"
     },
@@ -258,7 +258,7 @@
       "summary": "Gen-4可跨场景保持人物/道具外观一致，解决了AI视频生成的核心痛点。",
       "link": "https://runwayml.com/",
       "source": "新智元",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tag": "trend",
       "tagText": "趋势"
     },
@@ -267,7 +267,7 @@
       "summary": "2026年Q1 AI Agent领域融资超200亿美元，Coze、Dify、AutoGen等平台均完成重要融资。",
       "link": "https://www.geekpark.net/",
       "source": "极客公园",
-      "date": "2026-12-09",
+      "date": "2026-12-10",
       "tag": "trend",
       "tagText": "趋势"
     }
@@ -620,13 +620,22 @@
   ],
   "ecommerce": [
     {
+      "title": "当 Agent 开始自己查数据，亚马逊押注了一只「鸭子」",
+      "content": "今年的 AWS re:Invent 上，风头最盛的明星之一，是一只「鸭子」——开源数据库 DuckDB。在数据分析师和开发者圈子里，它早就小有名气，但这一次待遇明显不一样了：DuckLAB 联合创始人 Hannes Mühleisen 连续两天登上大会主舞台。AWS CEO Matt Garman 一再强调 DuckDB 的重要性：「未来，AWS 希望开发者和",
+      "link": "http://www.geekpark.net/news/375231",
+      "source": "极客公园",
+      "impact": "medium",
+      "impactText": "中",
+      "date": "2026-12-10"
+    },
+    {
       "title": "淘宝AI导购助手升级，理解语音+图片复合需求",
       "content": "新版导购助手支持用户拍照找同款，语音描述需求并直接定位商品，转化率提升35%。",
       "link": "https://36kr.com/",
       "source": "36Kr",
       "impact": "high",
       "impactText": "高",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "京东言犀大模型客服覆盖全品类，问题解决率92%",
@@ -635,7 +644,7 @@
       "source": "京东",
       "impact": "high",
       "impactText": "高",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "拼多多AI商品描述自动生成，商家效率提升10倍",
@@ -644,7 +653,7 @@
       "source": "36Kr",
       "impact": "high",
       "impactText": "高",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "TikTok Shop AI选品系统全球上线",
@@ -653,7 +662,7 @@
       "source": "TechCrunch",
       "impact": "high",
       "impactText": "高",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "Shopify AI建站+运营一键通：从选品到广告全自动",
@@ -662,7 +671,7 @@
       "source": "TechCrunch",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "SHEIN AI设计系统：7天从趋势到上架",
@@ -671,7 +680,7 @@
       "source": "36Kr",
       "impact": "high",
       "impactText": "高",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "亚马逊AI定价系统：实时竞争对手监控+自动调价",
@@ -680,7 +689,7 @@
       "source": "TechCrunch",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "抖音AI直播间：数字人主播全天无休带货",
@@ -689,7 +698,7 @@
       "source": "36Kr",
       "impact": "high",
       "impactText": "高",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "Temu AI供应链优化：海外仓备货准确率提升60%",
@@ -698,7 +707,7 @@
       "source": "36Kr",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "微信小店AI推荐算法升级，私域转化率翻番",
@@ -707,7 +716,7 @@
       "source": "极客公园",
       "impact": "high",
       "impactText": "高",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "跨境卖家AI客服工具：支持40+语言实时翻译",
@@ -716,7 +725,7 @@
       "source": "TechCrunch",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "天猫AI主图生成：上新效率提升5倍",
@@ -725,7 +734,7 @@
       "source": "36Kr",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "小红书AI种草内容审核：违规率降至0.1%",
@@ -734,7 +743,7 @@
       "source": "极客公园",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "eBay AI鉴定系统：二手商品真伪识别准确率99%",
@@ -743,7 +752,7 @@
       "source": "TechCrunch",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "唯品会AI个性化专场：精准匹配打折商品与用户喜好",
@@ -752,30 +761,15 @@
       "source": "36Kr",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     }
   ],
   "github": [
     {
       "name": "developers",
       "author": "trending",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "link": "https://github.com/trending/developers",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "name": "openui",
-      "author": "thesysdev",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "link": "https://github.com/thesysdev/openui",
+      "link": "https://github.com/trending/developers",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -784,12 +778,72 @@
           "name": "AI"
         }
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
+    },
+    {
+      "name": "magnitude",
+      "author": "magnitudedev",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "name": "github-actions",
+      "author": "apps",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "link": "https://github.com/apps/github-actions",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "name": "basalt",
+      "author": "jesdga95",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "link": "https://github.com/jesdga95/basalt",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-10"
+    },
+    {
+      "name": "openworker",
+      "author": "andrewyng",
+      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "link": "https://github.com/andrewyng/openworker",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "LLM"
+        }
+      ],
+      "date": "2026-12-10"
     },
     {
       "name": "VoltAgent",
       "author": "sponsors",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "link": "https://github.com/sponsors/VoltAgent",
       "stars": 0,
       "trend": 50,
@@ -799,12 +853,12 @@
           "name": "Agent"
         }
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "name": "awesome-design-md",
       "author": "VoltAgent",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "description": "Laravel Rust is a full-stack web framework for ambitious applications.",
       "link": "https://github.com/VoltAgent/awesome-design-md",
       "stars": 0,
       "trend": 50,
@@ -814,88 +868,28 @@
           "name": "Agent"
         }
       ],
-      "date": "2026-12-09"
-    },
-    {
-      "name": "magnitude",
-      "author": "magnitudedev",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "link": "https://github.com/magnitudedev/magnitude",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "name": "github-actions",
-      "author": "apps",
-      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
-      "link": "https://github.com/apps/github-actions",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "LLM"
-        }
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "name": "basalt",
-      "author": "jesdga95",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
-      "link": "https://github.com/jesdga95/basalt",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-09"
-    },
-    {
-      "name": "Niko1221",
-      "author": "sponsors",
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "link": "https://github.com/sponsors/Niko1221",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "name": "Strata",
       "author": "Niko1221",
-      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
       "link": "https://github.com/Niko1221/Strata",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "Agent"
+          "name": "AI"
         }
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "name": "orca",
-      "author": "stablyai",
-      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket &amp; 15+ sources.",
-      "link": "https://github.com/stablyai/orca",
+      "name": "bitcoin",
+      "author": "bitcoin",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "link": "https://github.com/bitcoin/bitcoin",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -904,13 +898,13 @@
           "name": "Agent"
         }
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
-      "name": "omlx",
-      "author": "jundot",
-      "description": "A guide on how to use the Figma MCP server",
-      "link": "https://github.com/jundot/omlx",
+      "name": "orca",
+      "author": "stablyai",
+      "description": "Cursor plugin specification and official plugins",
+      "link": "https://github.com/stablyai/orca",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -919,12 +913,30 @@
           "name": "AI"
         }
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
+    },
+    {
+      "name": "omlx",
+      "author": "jundot",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "link": "https://github.com/jundot/omlx",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "LLM"
+        },
+        {
+          "name": "Vision"
+        }
+      ],
+      "date": "2026-12-10"
     },
     {
       "name": "github-actions",
       "author": "apps",
-      "description": "The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu",
+      "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "link": "https://github.com/apps/github-actions",
       "stars": 0,
       "trend": 50,
@@ -934,43 +946,20 @@
           "name": "Agent"
         }
       ],
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     }
   ],
   "agents": [
     {
-      "title": "开源项目: manifest.json",
-      "author": "@anonymous",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "link": "https://github.com/manifest.json",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 4324,
-      "date": "2026-12-09"
-    },
-    {
-      "title": "开源项目: explore",
-      "author": "@anonymous",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "link": "https://github.com/explore",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 3045,
-      "date": "2026-12-09"
-    },
-    {
       "title": "开源项目: topics",
       "author": "@anonymous",
-      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "link": "https://github.com/topics",
       "tools": [
-        "GitHub",
-        "LLM"
+        "GitHub"
       ],
       "likes": 1697,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "开源项目: collections",
@@ -981,18 +970,7 @@
         "GitHub"
       ],
       "likes": 2046,
-      "date": "2026-12-09"
-    },
-    {
-      "title": "开源项目: explore",
-      "author": "@sponsors",
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "link": "https://github.com/sponsors/explore",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 7510,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "独立开发者用AI搭建自动化内容工厂",
@@ -1005,7 +983,7 @@
         "Zapier"
       ],
       "likes": 2340,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "退休教师用AI创作儿童故事系列",
@@ -1018,7 +996,7 @@
         "小红书"
       ],
       "likes": 5670,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "全职妈妈用AI开启副业月入2万",
@@ -1031,7 +1009,7 @@
         "1688"
       ],
       "likes": 8920,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "自由设计师的AI工作流完整分享",
@@ -1044,7 +1022,7 @@
         "Figma AI"
       ],
       "likes": 3120,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "乡村教师搭建AI英语陪练系统",
@@ -1057,7 +1035,7 @@
         "TTS"
       ],
       "likes": 15600,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "律师打造合同审查AI助手，效率提升10倍",
@@ -1070,7 +1048,7 @@
         "RAG"
       ],
       "likes": 4560,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "中学老师用AI批改作文，从4小时到20分钟",
@@ -1083,7 +1061,7 @@
         "Python"
       ],
       "likes": 7830,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "地方创业者用AI做非遗文创，登上央视",
@@ -1096,7 +1074,7 @@
         "淘宝"
       ],
       "likes": 12400,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "保险代理人打造AI客户服务助手",
@@ -1109,7 +1087,7 @@
         "微信"
       ],
       "likes": 2890,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "农村电商创业者AI选品系统月销百万",
@@ -1122,7 +1100,7 @@
         "1688"
       ],
       "likes": 9600,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "医生用AI整理患者随访记录",
@@ -1135,7 +1113,7 @@
         "Excel"
       ],
       "likes": 5210,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "婚庆公司AI策划：从5小时到30分钟",
@@ -1148,7 +1126,7 @@
         "Canva"
       ],
       "likes": 4100,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "编剧用AI预研剧本：6个月工作量缩至2周",
@@ -1161,7 +1139,7 @@
         "Notion"
       ],
       "likes": 3780,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "财务顾问搭建AI报表分析助手",
@@ -1174,7 +1152,7 @@
         "Python"
       ],
       "likes": 6300,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
     },
     {
       "title": "旅游博主AI生成攻略，月入10万",
@@ -1187,7 +1165,46 @@
         "剪映"
       ],
       "likes": 18500,
-      "date": "2026-12-09"
+      "date": "2026-12-10"
+    },
+    {
+      "title": "餐厅老板AI菜单设计+营销一体化",
+      "author": "@小厨房大梦想",
+      "description": "用AI分析客户评价优化菜品组合，同时生成小红书种草文案和抖音脚本，翻台率提升40%。",
+      "link": "https://chatgpt.com/",
+      "tools": [
+        "ChatGPT",
+        "豆包",
+        "美团"
+      ],
+      "likes": 2650,
+      "date": "2026-12-10"
+    },
+    {
+      "title": "心理咨询师AI预约+回访系统",
+      "author": "@心理小林",
+      "description": "搭建AI预约提醒和课后回访系统，自动发送测评问卷并整理分析，客户留存率提升50%。",
+      "link": "https://dify.ai/",
+      "tools": [
+        "Dify",
+        "Coze",
+        "微信"
+      ],
+      "likes": 3940,
+      "date": "2026-12-10"
+    },
+    {
+      "title": "程序员用AI重构遗留代码，工期缩短80%",
+      "author": "@代码清洁工",
+      "description": "10万行祖传Python代码用Cursor+Claude重构，3周完成原来预估3个月的工作，减少60%bug。",
+      "link": "https://cursor.com/",
+      "tools": [
+        "Cursor",
+        "Claude",
+        "GitHub"
+      ],
+      "likes": 21000,
+      "date": "2026-12-10"
     }
   ],
   "personalization": {
