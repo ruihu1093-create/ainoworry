@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-12 00:07:29",
+  "updatedAt": "2026-12-12 15:19:11",
   "news": [
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-12",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
       "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
@@ -65,11 +74,20 @@
       "tagText": "资讯"
     },
     {
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "link": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-10",
+      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+      "source": "Wired-AI",
+      "date": "2026-12-12",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+      "summary": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+      "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "source": "Wired-AI",
+      "date": "2026-12-12",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -140,24 +158,6 @@
       "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
       "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.",
       "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
-      "source": "Wired-AI",
-      "date": "2026-12-09",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
-      "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in ou",
-      "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
-      "source": "Wired-AI",
-      "date": "2026-12-09",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded",
-      "summary": "Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign ",
-      "link": "https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/",
       "source": "Wired-AI",
       "date": "2026-12-09",
       "tag": "trend",
@@ -799,25 +799,25 @@
       "date": "2026-12-12"
     },
     {
-      "name": "github-actions",
-      "author": "apps",
-      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
-      "link": "https://github.com/apps/github-actions",
+      "name": "magnitude",
+      "author": "magnitudedev",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "link": "https://github.com/magnitudedev/magnitude",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "AI"
+          "name": "Agent"
         }
       ],
       "date": "2026-12-12"
     },
     {
-      "name": "jesdga95",
-      "author": "sponsors",
-      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
-      "link": "https://github.com/sponsors/jesdga95",
+      "name": "github-actions",
+      "author": "apps",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "link": "https://github.com/apps/github-actions",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -831,8 +831,53 @@
     {
       "name": "basalt",
       "author": "jesdga95",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "link": "https://github.com/jesdga95/basalt",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "name": "Decepticon",
+      "author": "BitterSecurity",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "link": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "name": "dependabot",
+      "author": "apps",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "link": "https://github.com/apps/dependabot",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-12"
+    },
+    {
+      "name": "LangBot",
+      "author": "langbot-app",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "link": "https://github.com/langbot-app/LangBot",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -861,7 +906,7 @@
     {
       "name": "Niko1221",
       "author": "sponsors",
-      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "link": "https://github.com/sponsors/Niko1221",
       "stars": 0,
       "trend": 50,
@@ -876,7 +921,7 @@
     {
       "name": "Strata",
       "author": "Niko1221",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "link": "https://github.com/Niko1221/Strata",
       "stars": 0,
       "trend": 50,
@@ -884,6 +929,9 @@
       "tags": [
         {
           "name": "Agent"
+        },
+        {
+          "name": "Vision"
         }
       ],
       "date": "2026-12-12"
@@ -891,68 +939,8 @@
     {
       "name": "openworker",
       "author": "andrewyng",
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
-      "link": "https://github.com/andrewyng/openworker",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "name": "VoltAgent",
-      "author": "sponsors",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "link": "https://github.com/sponsors/VoltAgent",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "name": "awesome-design-md",
-      "author": "VoltAgent",
-      "description": "Bitcoin Core integration/staging tree",
-      "link": "https://github.com/VoltAgent/awesome-design-md",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "name": "Decepticon",
-      "author": "BitterSecurity",
-      "description": "Make Any Website your CLI &amp; automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
-      "link": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-12"
-    },
-    {
-      "name": "dependabot",
-      "author": "apps",
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "link": "https://github.com/apps/dependabot",
+      "link": "https://github.com/andrewyng/openworker",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -965,13 +953,28 @@
         }
       ],
       "date": "2026-12-12"
+    },
+    {
+      "name": "orca",
+      "author": "stablyai",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "link": "https://github.com/stablyai/orca",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-12"
     }
   ],
   "agents": [
     {
       "title": "开源项目: explore",
       "author": "@anonymous",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple",
       "link": "https://github.com/explore",
       "tools": [
         "GitHub"
@@ -982,11 +985,10 @@
     {
       "title": "开源项目: topics",
       "author": "@anonymous",
-      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
       "link": "https://github.com/topics",
       "tools": [
-        "GitHub",
-        "LLM"
+        "GitHub"
       ],
       "likes": 1697,
       "date": "2026-12-12"
@@ -994,7 +996,7 @@
     {
       "title": "开源项目: collections",
       "author": "@anonymous",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) ",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works",
       "link": "https://github.com/collections",
       "tools": [
         "GitHub"
@@ -1005,10 +1007,11 @@
     {
       "title": "开源项目: events",
       "author": "@anonymous",
-      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "description": "LLM inference server with continuous batching &amp; SSD caching for Apple Silicon — managed from the macOS menu bar",
       "link": "https://github.com/events",
       "tools": [
-        "GitHub"
+        "GitHub",
+        "LLM"
       ],
       "likes": 2526,
       "date": "2026-12-12"
@@ -1016,7 +1019,7 @@
     {
       "title": "开源项目: explore",
       "author": "@sponsors",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "link": "https://github.com/sponsors/explore",
       "tools": [
         "GitHub"
