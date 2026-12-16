@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-16 04:03:06",
+  "updatedAt": "2026-12-16 15:46:05",
   "news": [
+    {
+      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns abo",
+      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-16",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+      "summary": "Muse app will be available only on iOS in India at launch",
+      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-16",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
       "summary": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
@@ -65,29 +83,11 @@
       "tagText": "资讯"
     },
     {
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "link": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-15",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
-      "summary": "CMA said that Meta has to allow rival agents on WhatsApp while its investigation continues.",
-      "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-15",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Claude now lets you create widgets on iOS and Android",
-      "summary": "The company says users can simply describe the widget to Claude, and it'll put one together for you.",
-      "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-15",
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artif",
+      "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "source": "Wired-AI",
+      "date": "2026-12-16",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -155,11 +155,11 @@
       "tagText": "资讯"
     },
     {
-      "title": "The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle",
-      "summary": "Washington is outraged that advanced AI chips are being smuggled into China. But there’s far less debate happening about why keeping them out matters.",
-      "link": "https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/",
-      "source": "Wired-AI",
-      "date": "2026-12-11",
+      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
+      "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "source": "MIT-Tech-Review",
+      "date": "2026-12-16",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -796,21 +796,6 @@
       "date": "2026-12-16"
     },
     {
-      "name": "mksglu",
-      "author": "sponsors",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "link": "https://github.com/sponsors/mksglu",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-16"
-    },
-    {
       "name": "context-mode",
       "author": "mksglu",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
@@ -826,10 +811,55 @@
       "date": "2026-12-16"
     },
     {
+      "name": "github-actions",
+      "author": "apps",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "link": "https://github.com/apps/github-actions",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-16"
+    },
+    {
       "name": "Decepticon",
       "author": "BitterSecurity",
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "link": "https://github.com/BitterSecurity/Decepticon",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "name": "dependabot",
+      "author": "apps",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "link": "https://github.com/apps/dependabot",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "name": "Hentai-Park",
+      "author": "twobirdsfly",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "link": "https://github.com/twobirdsfly/Hentai-Park",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -844,25 +874,10 @@
       "date": "2026-12-16"
     },
     {
-      "name": "dependabot",
-      "author": "apps",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "link": "https://github.com/apps/dependabot",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-16"
-    },
-    {
-      "name": "magnitude",
-      "author": "magnitudedev",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "link": "https://github.com/magnitudedev/magnitude",
+      "name": "LangBot",
+      "author": "langbot-app",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "link": "https://github.com/langbot-app/LangBot",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -874,10 +889,43 @@
       "date": "2026-12-16"
     },
     {
-      "name": "LangBot",
-      "author": "langbot-app",
-      "description": "Hindsight: Agent Memory That Learns",
-      "link": "https://github.com/langbot-app/LangBot",
+      "name": "minimax-code",
+      "author": "MiniMax-AI",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
+      "link": "https://github.com/MiniMax-AI/minimax-code",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        },
+        {
+          "name": "RAG"
+        }
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "name": "magnitude",
+      "author": "magnitudedev",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "link": "https://github.com/magnitudedev/magnitude",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-16"
+    },
+    {
+      "name": "github-actions",
+      "author": "apps",
+      "description": "The agent that grows with you",
+      "link": "https://github.com/apps/github-actions",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -891,56 +939,8 @@
     {
       "name": "worldmonitor",
       "author": "koala73",
-      "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "link": "https://github.com/koala73/worldmonitor",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "LLM"
-        },
-        {
-          "name": "Vision"
-        }
-      ],
-      "date": "2026-12-16"
-    },
-    {
-      "name": "devin-ai-integration",
-      "author": "apps",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "link": "https://github.com/apps/devin-ai-integration",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-16"
-    },
-    {
-      "name": "PurpleDoubleD",
-      "author": "sponsors",
-      "description": "The agent that grows with you",
-      "link": "https://github.com/sponsors/PurpleDoubleD",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-16"
-    },
-    {
-      "name": "locally-uncensored",
-      "author": "PurpleDoubleD",
-      "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
-      "link": "https://github.com/PurpleDoubleD/locally-uncensored",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -976,20 +976,9 @@
       "date": "2026-12-16"
     },
     {
-      "title": "开源项目: explore",
-      "author": "@anonymous",
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. ",
-      "link": "https://github.com/explore",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 3045,
-      "date": "2026-12-16"
-    },
-    {
       "title": "开源项目: topics",
       "author": "@anonymous",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder in",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人",
       "link": "https://github.com/topics",
       "tools": [
         "GitHub"
@@ -998,24 +987,12 @@
       "date": "2026-12-16"
     },
     {
-      "title": "开源项目: events",
-      "author": "@anonymous",
-      "description": "Hindsight: Agent Memory That Learns",
-      "link": "https://github.com/events",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 2526,
-      "date": "2026-12-16"
-    },
-    {
       "title": "开源项目: explore",
       "author": "@sponsors",
-      "description": "Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. ",
       "link": "https://github.com/sponsors/explore",
       "tools": [
-        "GitHub",
-        "LLM"
+        "GitHub"
       ],
       "likes": 7510,
       "date": "2026-12-16"
@@ -1200,6 +1177,32 @@
         "Python"
       ],
       "likes": 6300,
+      "date": "2026-12-16"
+    },
+    {
+      "title": "旅游博主AI生成攻略，月入10万",
+      "author": "@背包不停歇",
+      "description": "旅行时用AI实时生成攻略草稿，回来后快速润色发布，内容产量提升5倍，广告收入大幅增长。",
+      "link": "https://www.perplexity.ai/",
+      "tools": [
+        "Perplexity",
+        "Kimi",
+        "剪映"
+      ],
+      "likes": 18500,
+      "date": "2026-12-16"
+    },
+    {
+      "title": "餐厅老板AI菜单设计+营销一体化",
+      "author": "@小厨房大梦想",
+      "description": "用AI分析客户评价优化菜品组合，同时生成小红书种草文案和抖音脚本，翻台率提升40%。",
+      "link": "https://chatgpt.com/",
+      "tools": [
+        "ChatGPT",
+        "豆包",
+        "美团"
+      ],
+      "likes": 2650,
       "date": "2026-12-16"
     }
   ],
