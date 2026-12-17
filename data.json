@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-17 02:58:10",
+  "updatedAt": "2026-12-17 09:25:27",
   "news": [
+    {
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-17",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
       "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
@@ -59,15 +68,6 @@
       "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
       "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
       "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-16",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Ramp’s valuation nearly doubles in 6 months with $3B raise",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of",
-      "link": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
       "source": "TechCrunch-AI",
       "date": "2026-12-16",
       "tag": "trend",
