@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-17 16:13:35",
+  "updatedAt": "2026-12-17 20:54:20",
   "news": [
+    {
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-17",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-17",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-17",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "summary": "The same model powering Muse's voice interactions is now available to developers.",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-17",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "summary": "Claude can also now live translate a conversation with another person",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-17",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-17",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
       "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
@@ -11,62 +65,35 @@
       "tagText": "资讯"
     },
     {
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "source": "TechCrunch-AI",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
+      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "source": "Wired-AI",
       "date": "2026-12-17",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "source": "TechCrunch-AI",
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behavin",
+      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "source": "Wired-AI",
       "date": "2026-12-17",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and f",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "source": "TechCrunch-AI",
+      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems",
+      "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "Wired-AI",
       "date": "2026-12-17",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI developm",
-      "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-16",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Muse arrives on Meta AI glasses in the US",
-      "summary": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
-      "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-16",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-16",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
-      "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his ",
+      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.",
       "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
       "source": "Wired-AI",
       "date": "2026-12-17",
@@ -119,24 +146,6 @@
       "tagText": "资讯"
     },
     {
-      "title": "That Viral Anti-Trump AI Slop Account Is Run by an Antisemitic Merch Store",
-      "summary": "Forbidden Clothes—a far-right clothing brand that also promotes racist and homophobic ideas—posts AI videos making fun of the MAGA faithful. They’re b",
-      "link": "https://www.wired.com/story/viral-anti-trump-ai-slop-account-is-run-by-forbidden-clothes-antisemitic-merch-store/",
-      "source": "Wired-AI",
-      "date": "2026-12-14",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Is Your AI Employee Struggling? Try Saying ‘I Love You’",
-      "summary": "In the workplace, AI agents might be even needier than human employees when it comes to words of affirmation.",
-      "link": "https://www.wired.com/story/is-your-ai-employee-struggling-try-saying-i-love-you/",
-      "source": "Wired-AI",
-      "date": "2026-12-14",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
       "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
       "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
@@ -149,15 +158,6 @@
       "title": "Why is the world so worried about China’s control of rare earths?",
       "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern",
       "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
-      "source": "MIT-Tech-Review",
-      "date": "2026-12-17",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems ",
-      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
       "source": "MIT-Tech-Review",
       "date": "2026-12-17",
       "tag": "trend",
@@ -620,22 +620,13 @@
   ],
   "ecommerce": [
     {
-      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
-      "content": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
-      "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
-      "source": "TechCrunch",
-      "impact": "medium",
-      "impactText": "中",
-      "date": "2026-12-17"
-    },
-    {
-      "title": "Build-A-Bear’s plan to break out of a slump? More experiential retail",
-      "content": "<img src=\"https://imgproxy.divecdn.com/NTG98uhdfXAQx1MLfd8xy6txMYpkqr54FGyTZTWfjGc/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9idWlsZF9hX2JlYXJfZmxvcmlkYV9zdG9yZS5q",
-      "link": "https://www.retaildive.com/news/build-a-bear-just-getting-started-holiday-toy-retail/877178/",
+      "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+      "content": "<img src=\"https://imgproxy.divecdn.com/ndcuR1Aow-12OjjfmUv6O8B-9AqoLP6i9FPGTOBotbA/g:nowe:0:84/c:2016:1138/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9JTUdfNDQwOC5qcGc=.",
+      "link": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164/",
       "source": "Retail-Dive",
       "impact": "medium",
       "impactText": "中",
-      "date": "2026-12-15"
+      "date": "2026-12-17"
     },
     {
       "title": "淘宝AI导购助手升级，理解语音+图片复合需求",
