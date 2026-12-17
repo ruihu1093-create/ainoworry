@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-17 09:25:27",
+  "updatedAt": "2026-12-17 16:13:35",
   "news": [
+    {
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-17",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "How Higgsfield built a fast-growing business around AI video",
       "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
@@ -56,20 +65,20 @@
       "tagText": "资讯"
     },
     {
-      "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
-      "summary": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
-      "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-16",
+      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his ",
+      "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "source": "Wired-AI",
+      "date": "2026-12-17",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
-      "summary": "Google previously claimed that AI and Search were too deeply integrated to allow schools to disable AI features without losing access to Search.",
-      "link": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-16",
+      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
+      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as th",
+      "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "source": "Wired-AI",
+      "date": "2026-12-17",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -128,38 +137,29 @@
       "tagText": "资讯"
     },
     {
-      "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
-      "summary": "Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off sy",
-      "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "source": "Wired-AI",
-      "date": "2026-12-13",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
-      "summary": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
-      "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
-      "source": "Wired-AI",
-      "date": "2026-12-12",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "The Download: The internet’s bot takeover and introducing AI @ Work",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
       "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
-      "link": "https://www.technologyreview.com/2026/12/16/1148243/the-download-internet-bot-takeover-ai-at-work/",
+      "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
       "source": "MIT-Tech-Review",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Modernizing enterprise infrastructure for AI",
-      "summary": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there wa",
-      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern",
+      "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
       "source": "MIT-Tech-Review",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "These 10 charts show what changed in AI in 2026",
+      "summary": "It’s been a crazy year for AI.&#160; The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems ",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT-Tech-Review",
+      "date": "2026-12-17",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -777,7 +777,7 @@
     {
       "name": "explore",
       "author": "sponsors",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "description": "Autonomous Hacking Agent for Red Team",
       "link": "https://github.com/sponsors/explore",
       "stars": 0,
       "trend": 50,
@@ -790,10 +790,10 @@
       "date": "2026-12-17"
     },
     {
-      "name": "developers",
-      "author": "trending",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "link": "https://github.com/trending/developers",
+      "name": "Decepticon",
+      "author": "BitterSecurity",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "link": "https://github.com/BitterSecurity/Decepticon",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -805,16 +805,46 @@
       "date": "2026-12-17"
     },
     {
-      "name": "context-mode",
-      "author": "mksglu",
+      "name": "dependabot",
+      "author": "apps",
       "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "link": "https://github.com/mksglu/context-mode",
+      "link": "https://github.com/apps/dependabot",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
           "name": "Agent"
+        }
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "name": "Hentai-Park",
+      "author": "twobirdsfly",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "link": "https://github.com/twobirdsfly/Hentai-Park",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "name": "context-mode",
+      "author": "mksglu",
+      "description": "OpenAI Plugins",
+      "link": "https://github.com/mksglu/context-mode",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
         }
       ],
       "date": "2026-12-17"
@@ -835,73 +865,10 @@
       "date": "2026-12-17"
     },
     {
-      "name": "Decepticon",
-      "author": "BitterSecurity",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "link": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "name": "dependabot",
-      "author": "apps",
-      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "link": "https://github.com/apps/dependabot",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "name": "Hentai-Park",
-      "author": "twobirdsfly",
-      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
-      "link": "https://github.com/twobirdsfly/Hentai-Park",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        },
-        {
-          "name": "Vision"
-        }
-      ],
-      "date": "2026-12-17"
-    },
-    {
       "name": "LangBot",
       "author": "langbot-app",
-      "description": "Local inference engine optimized for NVIDIA Blackwell",
-      "link": "https://github.com/langbot-app/LangBot",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-17"
-    },
-    {
-      "name": "minimax-code",
-      "author": "MiniMax-AI",
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
-      "link": "https://github.com/MiniMax-AI/minimax-code",
+      "link": "https://github.com/langbot-app/LangBot",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -918,7 +885,7 @@
     {
       "name": "magnitude",
       "author": "magnitudedev",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "link": "https://github.com/magnitudedev/magnitude",
       "stars": 0,
       "trend": 50,
@@ -946,16 +913,46 @@
       "date": "2026-12-17"
     },
     {
-      "name": "worldmonitor",
-      "author": "koala73",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "link": "https://github.com/koala73/worldmonitor",
+      "name": "devin-ai-integration",
+      "author": "apps",
+      "description": "Hindsight: Agent Memory That Learns",
+      "link": "https://github.com/apps/devin-ai-integration",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "AI"
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "name": "plugins",
+      "author": "openai",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "link": "https://github.com/openai/plugins",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-17"
+    },
+    {
+      "name": "minimax-code",
+      "author": "MiniMax-AI",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "link": "https://github.com/MiniMax-AI/minimax-code",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
         }
       ],
       "date": "2026-12-17"
@@ -965,7 +962,7 @@
     {
       "title": "开源项目: opensearch.xml",
       "author": "@anonymous",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works",
+      "description": "Autonomous Hacking Agent for Red Team",
       "link": "https://github.com/opensearch.xml",
       "tools": [
         "GitHub"
@@ -974,20 +971,32 @@
       "date": "2026-12-17"
     },
     {
-      "title": "开源项目: manifest.json",
+      "title": "开源项目: topics",
       "author": "@anonymous",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "link": "https://github.com/manifest.json",
+      "description": "OpenAI Plugins",
+      "link": "https://github.com/topics",
+      "tools": [
+        "GitHub",
+        "GPT-4"
+      ],
+      "likes": 1697,
+      "date": "2026-12-17"
+    },
+    {
+      "title": "开源项目: collections",
+      "author": "@anonymous",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
+      "link": "https://github.com/collections",
       "tools": [
         "GitHub"
       ],
-      "likes": 4324,
+      "likes": 2046,
       "date": "2026-12-17"
     },
     {
       "title": "开源项目: events",
       "author": "@anonymous",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "link": "https://github.com/events",
       "tools": [
         "GitHub"
@@ -998,7 +1007,7 @@
     {
       "title": "开源项目: explore",
       "author": "@sponsors",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "description": "The agent that grows with you",
       "link": "https://github.com/sponsors/explore",
       "tools": [
         "GitHub"
@@ -1199,19 +1208,6 @@
         "剪映"
       ],
       "likes": 18500,
-      "date": "2026-12-17"
-    },
-    {
-      "title": "餐厅老板AI菜单设计+营销一体化",
-      "author": "@小厨房大梦想",
-      "description": "用AI分析客户评价优化菜品组合，同时生成小红书种草文案和抖音脚本，翻台率提升40%。",
-      "link": "https://chatgpt.com/",
-      "tools": [
-        "ChatGPT",
-        "豆包",
-        "美团"
-      ],
-      "likes": 2650,
       "date": "2026-12-17"
     }
   ],
