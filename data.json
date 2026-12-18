@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-18 00:08:23",
+  "updatedAt": "2026-12-18 06:09:09",
   "news": [
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-18",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-18",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrail",
@@ -50,24 +68,6 @@
       "title": "Meta’s Muse wants to be the voice of your app",
       "summary": "The same model powering Muse's voice interactions is now available to developers.",
       "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-17",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "summary": "Claude can also now live translate a conversation with another person",
-      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-17",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
       "source": "TechCrunch-AI",
       "date": "2026-12-17",
       "tag": "trend",
