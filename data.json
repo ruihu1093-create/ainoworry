@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18 06:09:09",
+  "updatedAt": "2026-12-18 13:35:53",
   "news": [
     {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "title": "Thinking Machines launches its real-time AI model in limited preview",
       "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
       "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
       "source": "TechCrunch-AI",
@@ -74,6 +74,33 @@
       "tagText": "资讯"
     },
     {
+      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
+      "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, eve",
+      "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "source": "Wired-AI",
+      "date": "2026-12-18",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "20 Best Books About Technology, AI, and Sci-Fi, Picked by WIRED Editors",
+      "summary": "Books force us to engage with the power conflicts of our world—and urge us to come up with ways to solve them. Judging by the current moment, we’ve go",
+      "link": "https://www.wired.com/story/the-20-most-wired-books-of-all-time/",
+      "source": "Wired-AI",
+      "date": "2026-12-18",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
+      "summary": "As Long as You’re Honest About Your Polycule and Don’t Care if Your Mom Finds Out",
+      "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
+      "source": "Wired-AI",
+      "date": "2026-12-18",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
       "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
       "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—",
       "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
@@ -133,33 +160,6 @@
       "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
       "source": "Wired-AI",
       "date": "2026-12-16",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Arti",
-      "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-      "source": "Wired-AI",
-      "date": "2026-12-16",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-      "summary": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a si",
-      "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
-      "source": "Wired-AI",
-      "date": "2026-12-15",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
-      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
-      "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
-      "source": "MIT-Tech-Review",
-      "date": "2026-12-17",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -798,23 +798,8 @@
     {
       "name": "dependabot",
       "author": "apps",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "description": "OpenAI Plugins",
       "link": "https://github.com/apps/dependabot",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "name": "Hentai-Park",
-      "author": "twobirdsfly",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "link": "https://github.com/twobirdsfly/Hentai-Park",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -826,9 +811,24 @@
       "date": "2026-12-18"
     },
     {
+      "name": "Hentai-Park",
+      "author": "twobirdsfly",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "link": "https://github.com/twobirdsfly/Hentai-Park",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-18"
+    },
+    {
       "name": "context-mode",
       "author": "mksglu",
-      "description": "OpenAI Plugins",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "link": "https://github.com/mksglu/context-mode",
       "stars": 0,
       "trend": 50,
@@ -843,71 +843,8 @@
     {
       "name": "github-actions",
       "author": "apps",
-      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "link": "https://github.com/apps/github-actions",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "name": "LangBot",
-      "author": "langbot-app",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
-      "link": "https://github.com/langbot-app/LangBot",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        },
-        {
-          "name": "RAG"
-        }
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "name": "magnitude",
-      "author": "magnitudedev",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "link": "https://github.com/magnitudedev/magnitude",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "name": "github-actions",
-      "author": "apps",
-      "description": "The agent that grows with you",
       "link": "https://github.com/apps/github-actions",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-18"
-    },
-    {
-      "name": "devin-ai-integration",
-      "author": "apps",
-      "description": "Hindsight: Agent Memory That Learns",
-      "link": "https://github.com/apps/devin-ai-integration",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -921,8 +858,38 @@
     {
       "name": "plugins",
       "author": "openai",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "link": "https://github.com/openai/plugins",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "name": "LangBot",
+      "author": "langbot-app",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "link": "https://github.com/langbot-app/LangBot",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "name": "Argus",
+      "author": "Ray-lea",
+      "description": "The agent that grows with you",
+      "link": "https://github.com/Ray-lea/Argus",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -934,16 +901,46 @@
       "date": "2026-12-18"
     },
     {
-      "name": "minimax-code",
-      "author": "MiniMax-AI",
-      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "link": "https://github.com/MiniMax-AI/minimax-code",
+      "name": "zed-industries",
+      "author": "sponsors",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "link": "https://github.com/sponsors/zed-industries",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
           "name": "Agent"
+        }
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "name": "gpui",
+      "author": "zed-industries",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "link": "https://github.com/zed-industries/gpui",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "LLM"
+        }
+      ],
+      "date": "2026-12-18"
+    },
+    {
+      "name": "claude-code-best-practice",
+      "author": "shanraisshan",
+      "description": "Local inference engine optimized for NVIDIA Blackwell",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
         }
       ],
       "date": "2026-12-18"
@@ -964,35 +961,12 @@
     {
       "title": "开源项目: topics",
       "author": "@anonymous",
-      "description": "OpenAI Plugins",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
       "link": "https://github.com/topics",
       "tools": [
-        "GitHub",
-        "GPT-4"
+        "GitHub"
       ],
       "likes": 1697,
-      "date": "2026-12-18"
-    },
-    {
-      "title": "开源项目: collections",
-      "author": "@anonymous",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex &amp; 40+ agents",
-      "link": "https://github.com/collections",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 2046,
-      "date": "2026-12-18"
-    },
-    {
-      "title": "开源项目: events",
-      "author": "@anonymous",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "link": "https://github.com/events",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 2526,
       "date": "2026-12-18"
     },
     {
@@ -1199,6 +1173,32 @@
         "剪映"
       ],
       "likes": 18500,
+      "date": "2026-12-18"
+    },
+    {
+      "title": "餐厅老板AI菜单设计+营销一体化",
+      "author": "@小厨房大梦想",
+      "description": "用AI分析客户评价优化菜品组合，同时生成小红书种草文案和抖音脚本，翻台率提升40%。",
+      "link": "https://chatgpt.com/",
+      "tools": [
+        "ChatGPT",
+        "豆包",
+        "美团"
+      ],
+      "likes": 2650,
+      "date": "2026-12-18"
+    },
+    {
+      "title": "心理咨询师AI预约+回访系统",
+      "author": "@心理小林",
+      "description": "搭建AI预约提醒和课后回访系统，自动发送测评问卷并整理分析，客户留存率提升50%。",
+      "link": "https://dify.ai/",
+      "tools": [
+        "Dify",
+        "Coze",
+        "微信"
+      ],
+      "likes": 3940,
       "date": "2026-12-18"
     }
   ],
