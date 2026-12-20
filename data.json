@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-20 16:44:23",
+  "updatedAt": "2026-12-20 20:24:36",
   "news": [
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-20",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
       "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and lett",
@@ -79,15 +88,6 @@
       "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
       "source": "TechCrunch-AI",
       "date": "2026-12-18",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims ",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-17",
       "tag": "trend",
       "tagText": "资讯"
     },
