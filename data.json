@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-20 11:32:48",
+  "updatedAt": "2026-12-20 16:44:23",
   "news": [
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and lett",
+      "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-20",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his col",
@@ -77,15 +86,6 @@
       "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
       "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims ",
       "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-17",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Mercor acknowledges customers paused projects after security incident",
-      "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its clai",
-      "link": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
       "source": "TechCrunch-AI",
       "date": "2026-12-17",
       "tag": "trend",
@@ -781,10 +781,10 @@
       "date": "2026-12-20"
     },
     {
-      "name": "Decepticon",
-      "author": "BitterSecurity",
+      "name": "developers",
+      "author": "trending",
       "description": "OpenAI Plugins",
-      "link": "https://github.com/BitterSecurity/Decepticon",
+      "link": "https://github.com/trending/developers",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -796,10 +796,10 @@
       "date": "2026-12-20"
     },
     {
-      "name": "dependabot",
-      "author": "apps",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "link": "https://github.com/apps/dependabot",
+      "name": "Decepticon",
+      "author": "BitterSecurity",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "link": "https://github.com/BitterSecurity/Decepticon",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -811,16 +811,16 @@
       "date": "2026-12-20"
     },
     {
-      "name": "Hentai-Park",
-      "author": "twobirdsfly",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "link": "https://github.com/twobirdsfly/Hentai-Park",
+      "name": "dependabot",
+      "author": "apps",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "link": "https://github.com/apps/dependabot",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "Agent"
+          "name": "Vision"
         }
       ],
       "date": "2026-12-20"
@@ -841,61 +841,16 @@
       "date": "2026-12-20"
     },
     {
-      "name": "mksglu",
-      "author": "sponsors",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "link": "https://github.com/sponsors/mksglu",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-20"
-    },
-    {
-      "name": "context-mode",
-      "author": "mksglu",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "link": "https://github.com/mksglu/context-mode",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-20"
-    },
-    {
-      "name": "github-actions",
-      "author": "apps",
-      "description": "The agent that grows with you",
-      "link": "https://github.com/apps/github-actions",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-20"
-    },
-    {
       "name": "claude-code-best-practice",
       "author": "shanraisshan",
-      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "LLM"
+          "name": "Agent"
         }
       ],
       "date": "2026-12-20"
@@ -903,7 +858,7 @@
     {
       "name": "claude",
       "author": "apps",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "link": "https://github.com/apps/claude",
       "stars": 0,
       "trend": 50,
@@ -916,10 +871,10 @@
       "date": "2026-12-20"
     },
     {
-      "name": "Argus",
-      "author": "Ray-lea",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "link": "https://github.com/Ray-lea/Argus",
+      "name": "Hentai-Park",
+      "author": "twobirdsfly",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "link": "https://github.com/twobirdsfly/Hentai-Park",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -931,16 +886,61 @@
       "date": "2026-12-20"
     },
     {
-      "name": "LangBot",
-      "author": "langbot-app",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "link": "https://github.com/langbot-app/LangBot",
+      "name": "Argus",
+      "author": "Ray-lea",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "link": "https://github.com/Ray-lea/Argus",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-20"
+    },
+    {
+      "name": "Leonxlnx",
+      "author": "sponsors",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "link": "https://github.com/sponsors/Leonxlnx",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
           "name": "AI"
+        }
+      ],
+      "date": "2026-12-20"
+    },
+    {
+      "name": "cinetic",
+      "author": "Leonxlnx",
+      "description": "The agent that grows with you",
+      "link": "https://github.com/Leonxlnx/cinetic",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-20"
+    },
+    {
+      "name": "mksglu",
+      "author": "sponsors",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "link": "https://github.com/sponsors/mksglu",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
         }
       ],
       "date": "2026-12-20"
@@ -959,9 +959,32 @@
       "date": "2026-12-20"
     },
     {
+      "title": "开源项目: manifest.json",
+      "author": "@anonymous",
+      "description": "OpenAI Plugins",
+      "link": "https://github.com/manifest.json",
+      "tools": [
+        "GitHub",
+        "GPT-4"
+      ],
+      "likes": 4324,
+      "date": "2026-12-20"
+    },
+    {
+      "title": "开源项目: explore",
+      "author": "@anonymous",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "link": "https://github.com/explore",
+      "tools": [
+        "GitHub"
+      ],
+      "likes": 3045,
+      "date": "2026-12-20"
+    },
+    {
       "title": "开源项目: topics",
       "author": "@anonymous",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works",
       "link": "https://github.com/topics",
       "tools": [
         "GitHub"
@@ -972,7 +995,7 @@
     {
       "title": "开源项目: collections",
       "author": "@anonymous",
-      "description": "The agent that grows with you",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "link": "https://github.com/collections",
       "tools": [
         "GitHub"
@@ -983,7 +1006,7 @@
     {
       "title": "开源项目: explore",
       "author": "@sponsors",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description": "The agent that grows with you",
       "link": "https://github.com/sponsors/explore",
       "tools": [
         "GitHub"
@@ -1171,32 +1194,6 @@
         "Python"
       ],
       "likes": 6300,
-      "date": "2026-12-20"
-    },
-    {
-      "title": "旅游博主AI生成攻略，月入10万",
-      "author": "@背包不停歇",
-      "description": "旅行时用AI实时生成攻略草稿，回来后快速润色发布，内容产量提升5倍，广告收入大幅增长。",
-      "link": "https://www.perplexity.ai/",
-      "tools": [
-        "Perplexity",
-        "Kimi",
-        "剪映"
-      ],
-      "likes": 18500,
-      "date": "2026-12-20"
-    },
-    {
-      "title": "餐厅老板AI菜单设计+营销一体化",
-      "author": "@小厨房大梦想",
-      "description": "用AI分析客户评价优化菜品组合，同时生成小红书种草文案和抖音脚本，翻台率提升40%。",
-      "link": "https://chatgpt.com/",
-      "tools": [
-        "ChatGPT",
-        "豆包",
-        "美团"
-      ],
-      "likes": 2650,
       "date": "2026-12-20"
     }
   ],
