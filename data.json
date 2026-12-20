@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20 05:51:26",
+  "updatedAt": "2026-12-20 11:32:48",
   "news": [
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
@@ -92,6 +92,15 @@
       "tagText": "资讯"
     },
     {
+      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
+      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
+      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
+      "source": "Wired-AI",
+      "date": "2026-12-20",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
       "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
       "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
       "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
@@ -149,15 +158,6 @@
       "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
       "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
       "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "source": "Wired-AI",
-      "date": "2026-12-17",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behavin",
-      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
       "source": "Wired-AI",
       "date": "2026-12-17",
       "tag": "trend",
