@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-21 00:07:50",
+  "updatedAt": "2026-12-21 06:47:36",
   "news": [
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-21",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "summary": "\"If it replaces human creativity, then there's a problem.\"",
@@ -68,15 +77,6 @@
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pa",
       "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-18",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
       "source": "TechCrunch-AI",
       "date": "2026-12-18",
       "tag": "trend",
