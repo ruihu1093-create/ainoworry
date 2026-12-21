@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-21 06:47:36",
+  "updatedAt": "2026-12-21 16:33:37",
   "news": [
+    {
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop.",
+      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-21",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-21",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
       "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
@@ -65,20 +83,29 @@
       "tagText": "资讯"
     },
     {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-18",
+      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
+      "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their r",
+      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
+      "source": "Wired-AI",
+      "date": "2026-12-21",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pa",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-18",
+      "title": "Why People Hate Data Centers This Time Around",
+      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "source": "Wired-AI",
+      "date": "2026-12-21",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
+      "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "source": "Wired-AI",
+      "date": "2026-12-21",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -128,38 +155,11 @@
       "tagText": "资讯"
     },
     {
-      "title": "You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say",
-      "summary": "As long as you’re honest about your polycule and don’t care if your mom finds out.",
-      "link": "https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/",
-      "source": "Wired-AI",
-      "date": "2026-12-18",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
-      "summary": "This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—",
-      "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
-      "source": "Wired-AI",
-      "date": "2026-12-17",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
-      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.",
-      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
-      "source": "Wired-AI",
-      "date": "2026-12-17",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
-      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behavin",
-      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
-      "source": "Wired-AI",
-      "date": "2026-12-17",
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "summary": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. ",
+      "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+      "source": "MIT-Tech-Review",
+      "date": "2026-12-21",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -783,14 +783,14 @@
     {
       "name": "developers",
       "author": "trending",
-      "description": "OpenAI Plugins",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "link": "https://github.com/trending/developers",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "AI"
+          "name": "Agent"
         }
       ],
       "date": "2026-12-21"
@@ -798,38 +798,8 @@
     {
       "name": "Decepticon",
       "author": "BitterSecurity",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "description": "OpenAI Plugins",
       "link": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-21"
-    },
-    {
-      "name": "dependabot",
-      "author": "apps",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "link": "https://github.com/apps/dependabot",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Vision"
-        }
-      ],
-      "date": "2026-12-21"
-    },
-    {
-      "name": "plugins",
-      "author": "openai",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "link": "https://github.com/openai/plugins",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -841,10 +811,10 @@
       "date": "2026-12-21"
     },
     {
-      "name": "claude-code-best-practice",
-      "author": "shanraisshan",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "name": "dependabot",
+      "author": "apps",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "link": "https://github.com/apps/dependabot",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -856,9 +826,39 @@
       "date": "2026-12-21"
     },
     {
+      "name": "plugins",
+      "author": "openai",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "link": "https://github.com/openai/plugins",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-21"
+    },
+    {
+      "name": "claude-code-best-practice",
+      "author": "shanraisshan",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-21"
+    },
+    {
       "name": "claude",
       "author": "apps",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "link": "https://github.com/apps/claude",
       "stars": 0,
       "trend": 50,
@@ -873,7 +873,7 @@
     {
       "name": "Hentai-Park",
       "author": "twobirdsfly",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "link": "https://github.com/twobirdsfly/Hentai-Park",
       "stars": 0,
       "trend": 50,
@@ -888,7 +888,7 @@
     {
       "name": "Argus",
       "author": "Ray-lea",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description": "The agent that grows with you",
       "link": "https://github.com/Ray-lea/Argus",
       "stars": 0,
       "trend": 50,
@@ -901,10 +901,10 @@
       "date": "2026-12-21"
     },
     {
-      "name": "Leonxlnx",
-      "author": "sponsors",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "link": "https://github.com/sponsors/Leonxlnx",
+      "name": "gemini-code-assist",
+      "author": "apps",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "link": "https://github.com/apps/gemini-code-assist",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -916,25 +916,25 @@
       "date": "2026-12-21"
     },
     {
-      "name": "cinetic",
-      "author": "Leonxlnx",
-      "description": "The agent that grows with you",
-      "link": "https://github.com/Leonxlnx/cinetic",
+      "name": "3FS",
+      "author": "deepseek-ai",
+      "description": "GitHub热门AI项目，本周获得大量关注",
+      "link": "https://github.com/deepseek-ai/3FS",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "Agent"
+          "name": "AI"
         }
       ],
       "date": "2026-12-21"
     },
     {
-      "name": "mksglu",
-      "author": "sponsors",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "link": "https://github.com/sponsors/mksglu",
+      "name": "hermes-agent",
+      "author": "NousResearch",
+      "description": "GitHub热门AI项目，本周获得大量关注",
+      "link": "https://github.com/NousResearch/hermes-agent",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -961,30 +961,18 @@
     {
       "title": "开源项目: manifest.json",
       "author": "@anonymous",
-      "description": "OpenAI Plugins",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "link": "https://github.com/manifest.json",
       "tools": [
-        "GitHub",
-        "GPT-4"
+        "GitHub"
       ],
       "likes": 4324,
       "date": "2026-12-21"
     },
     {
-      "title": "开源项目: explore",
-      "author": "@anonymous",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "link": "https://github.com/explore",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 3045,
-      "date": "2026-12-21"
-    },
-    {
       "title": "开源项目: topics",
       "author": "@anonymous",
-      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
       "link": "https://github.com/topics",
       "tools": [
         "GitHub"
@@ -995,7 +983,7 @@
     {
       "title": "开源项目: collections",
       "author": "@anonymous",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "link": "https://github.com/collections",
       "tools": [
         "GitHub"
@@ -1194,6 +1182,19 @@
         "Python"
       ],
       "likes": 6300,
+      "date": "2026-12-21"
+    },
+    {
+      "title": "旅游博主AI生成攻略，月入10万",
+      "author": "@背包不停歇",
+      "description": "旅行时用AI实时生成攻略草稿，回来后快速润色发布，内容产量提升5倍，广告收入大幅增长。",
+      "link": "https://www.perplexity.ai/",
+      "tools": [
+        "Perplexity",
+        "Kimi",
+        "剪映"
+      ],
+      "likes": 18500,
       "date": "2026-12-21"
     }
   ],
