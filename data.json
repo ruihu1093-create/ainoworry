@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22 05:21:08",
+  "updatedAt": "2026-12-22 13:23:58",
   "news": [
     {
       "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
@@ -92,6 +92,15 @@
       "tagText": "资讯"
     },
     {
+      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
+      "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Film",
+      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
+      "source": "Wired-AI",
+      "date": "2026-12-22",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
       "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
       "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
       "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
@@ -149,15 +158,6 @@
       "title": "A Kill Switch for AI Chips Is a Security Nightmare",
       "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate th",
       "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "source": "Wired-AI",
-      "date": "2026-12-18",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Duolingo Went ‘AI First.’ Some Power Users Are Rage-Quitting",
-      "summary": "The language-learning app went hard on AI and added more mandatory games, causing some devotees to complain of errors and time-wasting sidequests, eve",
-      "link": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
       "source": "Wired-AI",
       "date": "2026-12-18",
       "tag": "trend",
@@ -759,7 +759,7 @@
     {
       "name": "explore",
       "author": "sponsors",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "link": "https://github.com/sponsors/explore",
       "stars": 0,
       "trend": 50,
@@ -774,23 +774,8 @@
     {
       "name": "developers",
       "author": "trending",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "link": "https://github.com/trending/developers",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "name": "Decepticon",
-      "author": "BitterSecurity",
       "description": "OpenAI Plugins",
-      "link": "https://github.com/BitterSecurity/Decepticon",
+      "link": "https://github.com/trending/developers",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -802,10 +787,25 @@
       "date": "2026-12-22"
     },
     {
-      "name": "dependabot",
-      "author": "apps",
+      "name": "Leonxlnx",
+      "author": "sponsors",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "link": "https://github.com/apps/dependabot",
+      "link": "https://github.com/sponsors/Leonxlnx",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "name": "cinetic",
+      "author": "Leonxlnx",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "link": "https://github.com/Leonxlnx/cinetic",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -819,14 +819,14 @@
     {
       "name": "plugins",
       "author": "openai",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "link": "https://github.com/openai/plugins",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "Agent"
+          "name": "AI"
         }
       ],
       "date": "2026-12-22"
@@ -834,7 +834,7 @@
     {
       "name": "claude-code-best-practice",
       "author": "shanraisshan",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "description": "A fast, native Microsoft Teams chat client.",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
       "stars": 0,
       "trend": 50,
@@ -847,10 +847,10 @@
       "date": "2026-12-22"
     },
     {
-      "name": "claude",
-      "author": "apps",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "link": "https://github.com/apps/claude",
+      "name": "Decepticon",
+      "author": "BitterSecurity",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "link": "https://github.com/BitterSecurity/Decepticon",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -862,10 +862,55 @@
       "date": "2026-12-22"
     },
     {
-      "name": "Hentai-Park",
-      "author": "twobirdsfly",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "link": "https://github.com/twobirdsfly/Hentai-Park",
+      "name": "dependabot",
+      "author": "apps",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "link": "https://github.com/apps/dependabot",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Vision"
+        }
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "name": "3FS",
+      "author": "deepseek-ai",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "link": "https://github.com/deepseek-ai/3FS",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "name": "danieldaeschle",
+      "author": "sponsors",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "link": "https://github.com/sponsors/danieldaeschle",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-22"
+    },
+    {
+      "name": "rusty-teams",
+      "author": "danieldaeschle",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "link": "https://github.com/danieldaeschle/rusty-teams",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -879,53 +924,8 @@
     {
       "name": "Argus",
       "author": "Ray-lea",
-      "description": "The agent that grows with you",
+      "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "link": "https://github.com/Ray-lea/Argus",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "name": "gemini-code-assist",
-      "author": "apps",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-      "link": "https://github.com/apps/gemini-code-assist",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "name": "3FS",
-      "author": "deepseek-ai",
-      "description": "GitHub热门AI项目，本周获得大量关注",
-      "link": "https://github.com/deepseek-ai/3FS",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-22"
-    },
-    {
-      "name": "hermes-agent",
-      "author": "NousResearch",
-      "description": "GitHub热门AI项目，本周获得大量关注",
-      "link": "https://github.com/NousResearch/hermes-agent",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -941,7 +941,7 @@
     {
       "title": "开源项目: opensearch.xml",
       "author": "@anonymous",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "link": "https://github.com/opensearch.xml",
       "tools": [
         "GitHub"
@@ -952,40 +952,30 @@
     {
       "title": "开源项目: manifest.json",
       "author": "@anonymous",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description": "OpenAI Plugins",
       "link": "https://github.com/manifest.json",
       "tools": [
-        "GitHub"
+        "GitHub",
+        "GPT-4"
       ],
       "likes": 4324,
       "date": "2026-12-22"
     },
     {
-      "title": "开源项目: topics",
+      "title": "开源项目: events",
       "author": "@anonymous",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "link": "https://github.com/topics",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "link": "https://github.com/events",
       "tools": [
         "GitHub"
       ],
-      "likes": 1697,
-      "date": "2026-12-22"
-    },
-    {
-      "title": "开源项目: collections",
-      "author": "@anonymous",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "link": "https://github.com/collections",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 2046,
+      "likes": 2526,
       "date": "2026-12-22"
     },
     {
       "title": "开源项目: explore",
       "author": "@sponsors",
-      "description": "The agent that grows with you",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "link": "https://github.com/sponsors/explore",
       "tools": [
         "GitHub"
@@ -1186,6 +1176,19 @@
         "剪映"
       ],
       "likes": 18500,
+      "date": "2026-12-22"
+    },
+    {
+      "title": "餐厅老板AI菜单设计+营销一体化",
+      "author": "@小厨房大梦想",
+      "description": "用AI分析客户评价优化菜品组合，同时生成小红书种草文案和抖音脚本，翻台率提升40%。",
+      "link": "https://chatgpt.com/",
+      "tools": [
+        "ChatGPT",
+        "豆包",
+        "美团"
+      ],
+      "likes": 2650,
       "date": "2026-12-22"
     }
   ],
