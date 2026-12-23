@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 06:57:35",
+  "updatedAt": "2026-12-23 14:41:24",
   "news": [
     {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -92,6 +92,15 @@
       "tagText": "资讯"
     },
     {
+      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
+      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
+      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+      "source": "Wired-AI",
+      "date": "2026-12-23",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
       "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
       "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defend",
       "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
@@ -151,15 +160,6 @@
       "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
       "source": "Wired-AI",
       "date": "2026-12-20",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "The ‘Dune’ Universe Hates AI Weapons. We All Should",
-      "summary": "Frank Herbert’s Dune novels take place in a universe where “thinking machines” are banned. Maybe 21st-century humans should pay attention.",
-      "link": "https://www.wired.com/story/dune-ai-weapons-warfare/",
-      "source": "Wired-AI",
-      "date": "2026-12-19",
       "tag": "trend",
       "tagText": "资讯"
     },
