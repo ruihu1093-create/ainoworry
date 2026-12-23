@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23 00:58:26",
+  "updatedAt": "2026-12-23 06:57:35",
   "news": [
     {
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
@@ -12,7 +12,7 @@
     },
     {
       "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch-AI",
       "date": "2026-12-22",
@@ -931,19 +931,16 @@
       "date": "2026-12-23"
     },
     {
-      "name": "gemini-skills",
-      "author": "google-gemini",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "link": "https://github.com/google-gemini/gemini-skills",
+      "name": "Argus",
+      "author": "Ray-lea",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "link": "https://github.com/Ray-lea/Argus",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
           "name": "Agent"
-        },
-        {
-          "name": "LLM"
         }
       ],
       "date": "2026-12-23"
