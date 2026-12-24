@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-24 08:13:42",
+  "updatedAt": "2026-12-24 16:05:41",
   "news": [
+    {
+      "title": "Why tech made us feel insane this year",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-24",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-24",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
@@ -74,20 +92,20 @@
       "tagText": "资讯"
     },
     {
-      "title": "Are we in the middle of the next crypto war?",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration",
-      "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-22",
+      "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
+      "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
+      "source": "Wired-AI",
+      "date": "2026-12-24",
       "tag": "trend",
       "tagText": "资讯"
     },
     {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-22",
+      "title": "Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope",
+      "summary": "This year saw the rise of papal parties, where people gather for live readings of Pope Leo XIV’s encyclical on the perils of AI. Tech bros, it seems, ",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
+      "source": "Wired-AI",
+      "date": "2026-12-24",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -142,24 +160,6 @@
       "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
       "source": "Wired-AI",
       "date": "2026-12-21",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
-      "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it.",
-      "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
-      "source": "Wired-AI",
-      "date": "2026-12-21",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up",
-      "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off.",
-      "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
-      "source": "Wired-AI",
-      "date": "2026-12-20",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -783,7 +783,7 @@
     {
       "name": "developers",
       "author": "trending",
-      "description": "OpenAI Plugins",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "link": "https://github.com/trending/developers",
       "stars": 0,
       "trend": 50,
@@ -798,14 +798,14 @@
     {
       "name": "Leonxlnx",
       "author": "sponsors",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
       "link": "https://github.com/sponsors/Leonxlnx",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "Agent"
+          "name": "AI"
         }
       ],
       "date": "2026-12-24"
@@ -813,53 +813,8 @@
     {
       "name": "cinetic",
       "author": "Leonxlnx",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "link": "https://github.com/Leonxlnx/cinetic",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-24"
-    },
-    {
-      "name": "plugins",
-      "author": "openai",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-      "link": "https://github.com/openai/plugins",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-24"
-    },
-    {
-      "name": "claude-code-best-practice",
-      "author": "shanraisshan",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
-      "link": "https://github.com/shanraisshan/claude-code-best-practice",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-24"
-    },
-    {
-      "name": "claude",
-      "author": "apps",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "link": "https://github.com/apps/claude",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -873,7 +828,7 @@
     {
       "name": "3FS",
       "author": "deepseek-ai",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
       "link": "https://github.com/deepseek-ai/3FS",
       "stars": 0,
       "trend": 50,
@@ -886,9 +841,24 @@
       "date": "2026-12-24"
     },
     {
+      "name": "fastrepl",
+      "author": "sponsors",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "link": "https://github.com/sponsors/fastrepl",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-24"
+    },
+    {
       "name": "anarlog",
       "author": "fastrepl",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "description": "OpenAI Plugins",
       "link": "https://github.com/fastrepl/anarlog",
       "stars": 0,
       "trend": 50,
@@ -903,23 +873,23 @@
     {
       "name": "devin-ai-integration",
       "author": "apps",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "link": "https://github.com/apps/devin-ai-integration",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "Agent"
+          "name": "AI"
         }
       ],
       "date": "2026-12-24"
     },
     {
-      "name": "gemini-skills",
-      "author": "google-gemini",
-      "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "link": "https://github.com/google-gemini/gemini-skills",
+      "name": "claude-code-best-practice",
+      "author": "shanraisshan",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "link": "https://github.com/shanraisshan/claude-code-best-practice",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -931,10 +901,10 @@
       "date": "2026-12-24"
     },
     {
-      "name": "gemini-code-assist",
+      "name": "claude",
       "author": "apps",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "link": "https://github.com/apps/gemini-code-assist",
+      "link": "https://github.com/apps/claude",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -942,6 +912,36 @@
         {
           "name": "Agent"
         },
+        {
+          "name": "LLM"
+        }
+      ],
+      "date": "2026-12-24"
+    },
+    {
+      "name": "gemini-skills",
+      "author": "google-gemini",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "link": "https://github.com/google-gemini/gemini-skills",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-24"
+    },
+    {
+      "name": "plugins",
+      "author": "openai",
+      "description": "the LLM vulnerability scanner",
+      "link": "https://github.com/openai/plugins",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
         {
           "name": "LLM"
         }
@@ -964,11 +964,10 @@
     {
       "title": "开源项目: manifest.json",
       "author": "@anonymous",
-      "description": "OpenAI Plugins",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
       "link": "https://github.com/manifest.json",
       "tools": [
-        "GitHub",
-        "GPT-4"
+        "GitHub"
       ],
       "likes": 4324,
       "date": "2026-12-24"
@@ -987,34 +986,36 @@
     {
       "title": "开源项目: topics",
       "author": "@anonymous",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "description": "OpenAI Plugins",
       "link": "https://github.com/topics",
       "tools": [
-        "GitHub"
+        "GitHub",
+        "GPT-4"
       ],
       "likes": 1697,
       "date": "2026-12-24"
     },
     {
-      "title": "开源项目: events",
+      "title": "开源项目: collections",
       "author": "@anonymous",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "link": "https://github.com/events",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "link": "https://github.com/collections",
       "tools": [
         "GitHub"
       ],
-      "likes": 2526,
+      "likes": 2046,
       "date": "2026-12-24"
     },
     {
-      "title": "开源项目: explore",
-      "author": "@sponsors",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "link": "https://github.com/sponsors/explore",
+      "title": "开源项目: events",
+      "author": "@anonymous",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for autom",
+      "link": "https://github.com/events",
       "tools": [
-        "GitHub"
+        "GitHub",
+        "GPT-4"
       ],
-      "likes": 7510,
+      "likes": 2526,
       "date": "2026-12-24"
     },
     {
