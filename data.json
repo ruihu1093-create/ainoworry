@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24 16:05:41",
+  "updatedAt": "2026-12-24 21:47:56",
   "news": [
     {
       "title": "Why tech made us feel insane this year",
@@ -903,8 +903,23 @@
     {
       "name": "claude",
       "author": "apps",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "link": "https://github.com/apps/claude",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-24"
+    },
+    {
+      "name": "reverse-api-engineer",
+      "author": "kalil0321",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -919,31 +934,16 @@
       "date": "2026-12-24"
     },
     {
-      "name": "gemini-skills",
-      "author": "google-gemini",
+      "name": "gemini-code-assist",
+      "author": "apps",
       "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "link": "https://github.com/google-gemini/gemini-skills",
+      "link": "https://github.com/apps/gemini-code-assist",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
           "name": "AI"
-        }
-      ],
-      "date": "2026-12-24"
-    },
-    {
-      "name": "plugins",
-      "author": "openai",
-      "description": "the LLM vulnerability scanner",
-      "link": "https://github.com/openai/plugins",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "LLM"
         }
       ],
       "date": "2026-12-24"
@@ -1009,13 +1009,24 @@
     {
       "title": "开源项目: events",
       "author": "@anonymous",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for autom",
+      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan p",
       "link": "https://github.com/events",
+      "tools": [
+        "GitHub"
+      ],
+      "likes": 2526,
+      "date": "2026-12-24"
+    },
+    {
+      "title": "开源项目: explore",
+      "author": "@sponsors",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for autom",
+      "link": "https://github.com/sponsors/explore",
       "tools": [
         "GitHub",
         "GPT-4"
       ],
-      "likes": 2526,
+      "likes": 7510,
       "date": "2026-12-24"
     },
     {
@@ -1185,19 +1196,6 @@
         "Notion"
       ],
       "likes": 3780,
-      "date": "2026-12-24"
-    },
-    {
-      "title": "财务顾问搭建AI报表分析助手",
-      "author": "@CFO老李",
-      "description": "基于本地部署的开源大模型搭建财务分析Agent，能读取报表自动识别风险和异常项，数据不出企业。",
-      "link": "https://ollama.com/",
-      "tools": [
-        "Ollama",
-        "DeepSeek",
-        "Python"
-      ],
-      "likes": 6300,
       "date": "2026-12-24"
     }
   ],
