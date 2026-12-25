@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 09:49:44",
+  "updatedAt": "2026-12-25 17:00:10",
   "news": [
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -796,10 +796,10 @@
       "date": "2026-12-25"
     },
     {
-      "name": "Leonxlnx",
-      "author": "sponsors",
+      "name": "cinetic",
+      "author": "Leonxlnx",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-      "link": "https://github.com/sponsors/Leonxlnx",
+      "link": "https://github.com/Leonxlnx/cinetic",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -811,10 +811,10 @@
       "date": "2026-12-25"
     },
     {
-      "name": "cinetic",
-      "author": "Leonxlnx",
+      "name": "3FS",
+      "author": "deepseek-ai",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "link": "https://github.com/Leonxlnx/cinetic",
+      "link": "https://github.com/deepseek-ai/3FS",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -826,16 +826,16 @@
       "date": "2026-12-25"
     },
     {
-      "name": "3FS",
-      "author": "deepseek-ai",
-      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "link": "https://github.com/deepseek-ai/3FS",
+      "name": "reverse-api-engineer",
+      "author": "kalil0321",
+      "description": "the LLM vulnerability scanner",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "AI"
+          "name": "LLM"
         }
       ],
       "date": "2026-12-25"
@@ -843,7 +843,7 @@
     {
       "name": "fastrepl",
       "author": "sponsors",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "link": "https://github.com/sponsors/fastrepl",
       "stars": 0,
       "trend": 50,
@@ -858,14 +858,14 @@
     {
       "name": "anarlog",
       "author": "fastrepl",
-      "description": "OpenAI Plugins",
+      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "link": "https://github.com/fastrepl/anarlog",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "AI"
+          "name": "Agent"
         }
       ],
       "date": "2026-12-25"
@@ -888,23 +888,23 @@
     {
       "name": "claude-code-best-practice",
       "author": "shanraisshan",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "description": "High performance self-hosted photo and video management solution.",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "Agent"
+          "name": "AI"
         }
       ],
       "date": "2026-12-25"
     },
     {
-      "name": "claude",
-      "author": "apps",
-      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "link": "https://github.com/apps/claude",
+      "name": "garak",
+      "author": "NVIDIA",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "link": "https://github.com/NVIDIA/garak",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -916,10 +916,25 @@
       "date": "2026-12-25"
     },
     {
-      "name": "reverse-api-engineer",
-      "author": "kalil0321",
+      "name": "github-actions",
+      "author": "apps",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "link": "https://github.com/apps/github-actions",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Vibe-Trading",
+      "author": "HKUDS",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "link": "https://github.com/kalil0321/reverse-api-engineer",
+      "link": "https://github.com/HKUDS/Vibe-Trading",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -929,21 +944,6 @@
         },
         {
           "name": "LLM"
-        }
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "name": "gemini-code-assist",
-      "author": "apps",
-      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
-      "link": "https://github.com/apps/gemini-code-assist",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
         }
       ],
       "date": "2026-12-25"
@@ -975,10 +975,11 @@
     {
       "title": "开源项目: explore",
       "author": "@anonymous",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description": "the LLM vulnerability scanner",
       "link": "https://github.com/explore",
       "tools": [
-        "GitHub"
+        "GitHub",
+        "LLM"
       ],
       "likes": 3045,
       "date": "2026-12-25"
@@ -986,47 +987,12 @@
     {
       "title": "开源项目: topics",
       "author": "@anonymous",
-      "description": "OpenAI Plugins",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "link": "https://github.com/topics",
       "tools": [
-        "GitHub",
-        "GPT-4"
+        "GitHub"
       ],
       "likes": 1697,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "开源项目: collections",
-      "author": "@anonymous",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "link": "https://github.com/collections",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 2046,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "开源项目: events",
-      "author": "@anonymous",
-      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan p",
-      "link": "https://github.com/events",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 2526,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "开源项目: explore",
-      "author": "@sponsors",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for autom",
-      "link": "https://github.com/sponsors/explore",
-      "tools": [
-        "GitHub",
-        "GPT-4"
-      ],
-      "likes": 7510,
       "date": "2026-12-25"
     },
     {
@@ -1196,6 +1162,45 @@
         "Notion"
       ],
       "likes": 3780,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "财务顾问搭建AI报表分析助手",
+      "author": "@CFO老李",
+      "description": "基于本地部署的开源大模型搭建财务分析Agent，能读取报表自动识别风险和异常项，数据不出企业。",
+      "link": "https://ollama.com/",
+      "tools": [
+        "Ollama",
+        "DeepSeek",
+        "Python"
+      ],
+      "likes": 6300,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "旅游博主AI生成攻略，月入10万",
+      "author": "@背包不停歇",
+      "description": "旅行时用AI实时生成攻略草稿，回来后快速润色发布，内容产量提升5倍，广告收入大幅增长。",
+      "link": "https://www.perplexity.ai/",
+      "tools": [
+        "Perplexity",
+        "Kimi",
+        "剪映"
+      ],
+      "likes": 18500,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "餐厅老板AI菜单设计+营销一体化",
+      "author": "@小厨房大梦想",
+      "description": "用AI分析客户评价优化菜品组合，同时生成小红书种草文案和抖音脚本，翻台率提升40%。",
+      "link": "https://chatgpt.com/",
+      "tools": [
+        "ChatGPT",
+        "豆包",
+        "美团"
+      ],
+      "likes": 2650,
       "date": "2026-12-25"
     }
   ],
