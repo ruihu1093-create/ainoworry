@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25 17:00:10",
+  "updatedAt": "2026-12-25 21:54:42",
   "news": [
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
@@ -856,24 +856,9 @@
       "date": "2026-12-25"
     },
     {
-      "name": "anarlog",
-      "author": "fastrepl",
-      "description": "3,946+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "link": "https://github.com/fastrepl/anarlog",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-25"
-    },
-    {
       "name": "devin-ai-integration",
       "author": "apps",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "description": "High performance self-hosted photo and video management solution.",
       "link": "https://github.com/apps/devin-ai-integration",
       "stars": 0,
       "trend": 50,
@@ -888,7 +873,7 @@
     {
       "name": "claude-code-best-practice",
       "author": "shanraisshan",
-      "description": "High performance self-hosted photo and video management solution.",
+      "description": "Rune: Native UI framework",
       "link": "https://github.com/shanraisshan/claude-code-best-practice",
       "stars": 0,
       "trend": 50,
@@ -901,9 +886,24 @@
       "date": "2026-12-25"
     },
     {
+      "name": "claude",
+      "author": "apps",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "link": "https://github.com/apps/claude",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-25"
+    },
+    {
       "name": "garak",
       "author": "NVIDIA",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
       "link": "https://github.com/NVIDIA/garak",
       "stars": 0,
       "trend": 50,
@@ -918,23 +918,8 @@
     {
       "name": "github-actions",
       "author": "apps",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "link": "https://github.com/apps/github-actions",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-25"
-    },
-    {
-      "name": "Vibe-Trading",
-      "author": "HKUDS",
       "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
-      "link": "https://github.com/HKUDS/Vibe-Trading",
+      "link": "https://github.com/apps/github-actions",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -944,6 +929,21 @@
         },
         {
           "name": "LLM"
+        }
+      ],
+      "date": "2026-12-25"
+    },
+    {
+      "name": "Vibe-Trading",
+      "author": "HKUDS",
+      "description": "UI motion agent, a library of 66+ crafted transitions, skills that fits your workflow.",
+      "link": "https://github.com/HKUDS/Vibe-Trading",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
         }
       ],
       "date": "2026-12-25"
@@ -993,6 +993,17 @@
         "GitHub"
       ],
       "likes": 1697,
+      "date": "2026-12-25"
+    },
+    {
+      "title": "开源项目: explore",
+      "author": "@sponsors",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "link": "https://github.com/sponsors/explore",
+      "tools": [
+        "GitHub"
+      ],
+      "likes": 7510,
       "date": "2026-12-25"
     },
     {
@@ -1188,19 +1199,6 @@
         "剪映"
       ],
       "likes": 18500,
-      "date": "2026-12-25"
-    },
-    {
-      "title": "餐厅老板AI菜单设计+营销一体化",
-      "author": "@小厨房大梦想",
-      "description": "用AI分析客户评价优化菜品组合，同时生成小红书种草文案和抖音脚本，翻台率提升40%。",
-      "link": "https://chatgpt.com/",
-      "tools": [
-        "ChatGPT",
-        "豆包",
-        "美团"
-      ],
-      "likes": 2650,
       "date": "2026-12-25"
     }
   ],
