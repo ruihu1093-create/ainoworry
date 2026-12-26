@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26 08:29:49",
+  "updatedAt": "2026-12-26 15:29:56",
   "news": [
     {
       "title": "2026 was the year AI pace-quitting became a thing",
@@ -92,6 +92,24 @@
       "tagText": "资讯"
     },
     {
+      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
+      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
+      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
+      "source": "Wired-AI",
+      "date": "2026-12-26",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "You’ll Need to Update Your Phone More Often Now",
+      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. F",
+      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
+      "source": "Wired-AI",
+      "date": "2026-12-26",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
       "title": "The Year the Internet Learned to Stop Worrying and Love Fake Content",
       "summary": "A previously skeptical public is now enamored with AI-generated memes and videos online. What does this mean for the culture at large?",
       "link": "https://www.wired.com/story/expired-tired-wired-ai-memes-fake-content/",
@@ -140,24 +158,6 @@
       "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
       "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
       "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "source": "Wired-AI",
-      "date": "2026-12-21",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "‘Artificial’ Roasts AI’s Creators—and Sends a Dark Warning About Its Dangers",
-      "summary": "From their dorky parties to their weird walks, the movie holds OpenAI CEO Sam Altman and other stakeholders with contempt, while demonstrating their r",
-      "link": "https://www.wired.com/story/artificial-roasts-ais-creators-and-sends-a-dark-warning-about-its-dangers/",
-      "source": "Wired-AI",
-      "date": "2026-12-21",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Why People Hate Data Centers This Time Around",
-      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods",
-      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
       "source": "Wired-AI",
       "date": "2026-12-21",
       "tag": "trend",
@@ -768,8 +768,23 @@
     {
       "name": "explore",
       "author": "sponsors",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
       "link": "https://github.com/sponsors/explore",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "name": "developers",
+      "author": "trending",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "link": "https://github.com/trending/developers",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -781,10 +796,10 @@
       "date": "2026-12-26"
     },
     {
-      "name": "developers",
-      "author": "trending",
+      "name": "Leonxlnx",
+      "author": "sponsors",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "link": "https://github.com/trending/developers",
+      "link": "https://github.com/sponsors/Leonxlnx",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -811,21 +826,6 @@
       "date": "2026-12-26"
     },
     {
-      "name": "3FS",
-      "author": "deepseek-ai",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "link": "https://github.com/deepseek-ai/3FS",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-26"
-    },
-    {
       "name": "reverse-api-engineer",
       "author": "kalil0321",
       "description": "the LLM vulnerability scanner",
@@ -841,9 +841,24 @@
       "date": "2026-12-26"
     },
     {
+      "name": "3FS",
+      "author": "deepseek-ai",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "link": "https://github.com/deepseek-ai/3FS",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
       "name": "fastrepl",
       "author": "sponsors",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "link": "https://github.com/sponsors/fastrepl",
       "stars": 0,
       "trend": 50,
@@ -858,23 +873,8 @@
     {
       "name": "anarlog",
       "author": "fastrepl",
-      "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
       "link": "https://github.com/fastrepl/anarlog",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-26"
-    },
-    {
-      "name": "devin-ai-integration",
-      "author": "apps",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "link": "https://github.com/apps/devin-ai-integration",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -886,10 +886,10 @@
       "date": "2026-12-26"
     },
     {
-      "name": "claude-code-best-practice",
-      "author": "shanraisshan",
+      "name": "devin-ai-integration",
+      "author": "apps",
       "description": "High performance self-hosted photo and video management solution.",
-      "link": "https://github.com/shanraisshan/claude-code-best-practice",
+      "link": "https://github.com/apps/devin-ai-integration",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -903,23 +903,8 @@
     {
       "name": "garak",
       "author": "NVIDIA",
-      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
       "link": "https://github.com/NVIDIA/garak",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-26"
-    },
-    {
-      "name": "github-actions",
-      "author": "apps",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "link": "https://github.com/apps/github-actions",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -933,8 +918,23 @@
     {
       "name": "Vibe-Trading",
       "author": "HKUDS",
-      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "description": "real time face swap and one-click video deepfake with only a single image",
       "link": "https://github.com/HKUDS/Vibe-Trading",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Vision"
+        }
+      ],
+      "date": "2026-12-26"
+    },
+    {
+      "name": "sickn33",
+      "author": "sponsors",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "link": "https://github.com/sponsors/sickn33",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -951,20 +951,9 @@
   ],
   "agents": [
     {
-      "title": "开源项目: opensearch.xml",
-      "author": "@anonymous",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "link": "https://github.com/opensearch.xml",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 2325,
-      "date": "2026-12-26"
-    },
-    {
       "title": "开源项目: manifest.json",
       "author": "@anonymous",
-      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "link": "https://github.com/manifest.json",
       "tools": [
         "GitHub"
@@ -993,6 +982,28 @@
         "GitHub"
       ],
       "likes": 1697,
+      "date": "2026-12-26"
+    },
+    {
+      "title": "开源项目: collections",
+      "author": "@anonymous",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+      "link": "https://github.com/collections",
+      "tools": [
+        "GitHub"
+      ],
+      "likes": 2046,
+      "date": "2026-12-26"
+    },
+    {
+      "title": "开源项目: explore",
+      "author": "@sponsors",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "link": "https://github.com/sponsors/explore",
+      "tools": [
+        "GitHub"
+      ],
+      "likes": 7510,
       "date": "2026-12-26"
     },
     {
@@ -1188,19 +1199,6 @@
         "剪映"
       ],
       "likes": 18500,
-      "date": "2026-12-26"
-    },
-    {
-      "title": "餐厅老板AI菜单设计+营销一体化",
-      "author": "@小厨房大梦想",
-      "description": "用AI分析客户评价优化菜品组合，同时生成小红书种草文案和抖音脚本，翻台率提升40%。",
-      "link": "https://chatgpt.com/",
-      "tools": [
-        "ChatGPT",
-        "豆包",
-        "美团"
-      ],
-      "likes": 2650,
       "date": "2026-12-26"
     }
   ],
