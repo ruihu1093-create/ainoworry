@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-26 15:29:56",
+  "updatedAt": "2026-12-26 19:54:03",
   "news": [
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a ",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-26",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "2026 was the year AI pace-quitting became a thing",
       "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that",
@@ -77,15 +86,6 @@
       "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
       "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
       "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-22",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch-AI",
       "date": "2026-12-22",
       "tag": "trend",
@@ -858,7 +858,7 @@
     {
       "name": "fastrepl",
       "author": "sponsors",
-      "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "link": "https://github.com/sponsors/fastrepl",
       "stars": 0,
       "trend": 50,
