@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27 04:01:25",
+  "updatedAt": "2026-12-27 11:33:35",
   "news": [
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -92,6 +92,24 @@
       "tagText": "资讯"
     },
     {
+      "title": "Vibe Printing Is the Future of Manufacturing",
+      "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home.",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
+      "source": "Wired-AI",
+      "date": "2026-12-27",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "It’s Official. I’m a Widget Guy Now",
+      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own spa",
+      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
+      "source": "Wired-AI",
+      "date": "2026-12-27",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
       "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
@@ -142,24 +160,6 @@
       "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
       "source": "Wired-AI",
       "date": "2026-12-22",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Audiences Don’t Want AI. Hollywood Should Listen to Them",
-      "summary": "Some of 2026’s biggest movies at the box office—The Odyssey, Backrooms, Dune: Part Three—looked nothing like the slop filling social media feeds. Film",
-      "link": "https://www.wired.com/story/expired-tired-wired-hollywood-ai/",
-      "source": "Wired-AI",
-      "date": "2026-12-22",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
-      "summary": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
-      "link": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
-      "source": "Wired-AI",
-      "date": "2026-12-21",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -781,16 +781,31 @@
       "date": "2026-12-27"
     },
     {
-      "name": "developers",
-      "author": "trending",
+      "name": "GNM",
+      "author": "google",
       "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "link": "https://github.com/trending/developers",
+      "link": "https://github.com/google/GNM",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
           "name": "Agent"
+        }
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "name": "OpenHack",
+      "author": "openhackai",
+      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+      "link": "https://github.com/openhackai/OpenHack",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
         }
       ],
       "date": "2026-12-27"
@@ -811,10 +826,10 @@
       "date": "2026-12-27"
     },
     {
-      "name": "cinetic",
-      "author": "Leonxlnx",
+      "name": "Horizon",
+      "author": "Thysrael",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-      "link": "https://github.com/Leonxlnx/cinetic",
+      "link": "https://github.com/Thysrael/Horizon",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -826,25 +841,25 @@
       "date": "2026-12-27"
     },
     {
-      "name": "reverse-api-engineer",
-      "author": "kalil0321",
-      "description": "the LLM vulnerability scanner",
-      "link": "https://github.com/kalil0321/reverse-api-engineer",
+      "name": "3FS",
+      "author": "deepseek-ai",
+      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "link": "https://github.com/deepseek-ai/3FS",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "LLM"
+          "name": "Agent"
         }
       ],
       "date": "2026-12-27"
     },
     {
-      "name": "3FS",
-      "author": "deepseek-ai",
+      "name": "reverse-api-engineer",
+      "author": "kalil0321",
       "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "link": "https://github.com/deepseek-ai/3FS",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -858,83 +873,8 @@
     {
       "name": "fastrepl",
       "author": "sponsors",
-      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "link": "https://github.com/sponsors/fastrepl",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "name": "anarlog",
-      "author": "fastrepl",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
-      "link": "https://github.com/fastrepl/anarlog",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "name": "devin-ai-integration",
-      "author": "apps",
-      "description": "High performance self-hosted photo and video management solution.",
-      "link": "https://github.com/apps/devin-ai-integration",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "name": "garak",
-      "author": "NVIDIA",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "link": "https://github.com/NVIDIA/garak",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "name": "Vibe-Trading",
-      "author": "HKUDS",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "link": "https://github.com/HKUDS/Vibe-Trading",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Vision"
-        }
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "name": "sickn33",
-      "author": "sponsors",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "link": "https://github.com/sponsors/sickn33",
+      "link": "https://github.com/sponsors/fastrepl",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -947,36 +887,73 @@
         }
       ],
       "date": "2026-12-27"
+    },
+    {
+      "name": "anarlog",
+      "author": "fastrepl",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "link": "https://github.com/fastrepl/anarlog",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Vision"
+        }
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "name": "devin-ai-integration",
+      "author": "apps",
+      "description": "the LLM vulnerability scanner",
+      "link": "https://github.com/apps/devin-ai-integration",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "LLM"
+        }
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "name": "agentic-awesome-skills",
+      "author": "sickn33",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "link": "https://github.com/sickn33/agentic-awesome-skills",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "name": "github-actions",
+      "author": "apps",
+      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+      "link": "https://github.com/apps/github-actions",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-27"
     }
   ],
   "agents": [
     {
-      "title": "开源项目: manifest.json",
-      "author": "@anonymous",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "link": "https://github.com/manifest.json",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 4324,
-      "date": "2026-12-27"
-    },
-    {
-      "title": "开源项目: explore",
-      "author": "@anonymous",
-      "description": "the LLM vulnerability scanner",
-      "link": "https://github.com/explore",
-      "tools": [
-        "GitHub",
-        "LLM"
-      ],
-      "likes": 3045,
-      "date": "2026-12-27"
-    },
-    {
       "title": "开源项目: topics",
       "author": "@anonymous",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
       "link": "https://github.com/topics",
       "tools": [
         "GitHub"
@@ -987,7 +964,7 @@
     {
       "title": "开源项目: collections",
       "author": "@anonymous",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "link": "https://github.com/collections",
       "tools": [
         "GitHub"
@@ -996,14 +973,15 @@
       "date": "2026-12-27"
     },
     {
-      "title": "开源项目: explore",
-      "author": "@sponsors",
-      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "link": "https://github.com/sponsors/explore",
+      "title": "开源项目: events",
+      "author": "@anonymous",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize p",
+      "link": "https://github.com/events",
       "tools": [
-        "GitHub"
+        "GitHub",
+        "LLM"
       ],
-      "likes": 7510,
+      "likes": 2526,
       "date": "2026-12-27"
     },
     {
@@ -1199,6 +1177,32 @@
         "剪映"
       ],
       "likes": 18500,
+      "date": "2026-12-27"
+    },
+    {
+      "title": "餐厅老板AI菜单设计+营销一体化",
+      "author": "@小厨房大梦想",
+      "description": "用AI分析客户评价优化菜品组合，同时生成小红书种草文案和抖音脚本，翻台率提升40%。",
+      "link": "https://chatgpt.com/",
+      "tools": [
+        "ChatGPT",
+        "豆包",
+        "美团"
+      ],
+      "likes": 2650,
+      "date": "2026-12-27"
+    },
+    {
+      "title": "心理咨询师AI预约+回访系统",
+      "author": "@心理小林",
+      "description": "搭建AI预约提醒和课后回访系统，自动发送测评问卷并整理分析，客户留存率提升50%。",
+      "link": "https://dify.ai/",
+      "tools": [
+        "Dify",
+        "Coze",
+        "微信"
+      ],
+      "likes": 3940,
       "date": "2026-12-27"
     }
   ],
