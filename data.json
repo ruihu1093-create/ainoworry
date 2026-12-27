@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-27 17:44:31",
+  "updatedAt": "2026-12-27 21:50:30",
   "news": [
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-27",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people",
@@ -77,15 +86,6 @@
       "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
       "summary": "Anthropic, the first publicly traded AI company, is operated by tens of thousands of agents while humans struggle to catch up, according to employees ",
       "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-23",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
       "source": "TechCrunch-AI",
       "date": "2026-12-23",
       "tag": "trend",
@@ -843,7 +843,7 @@
     {
       "name": "3FS",
       "author": "deepseek-ai",
-      "description": "3,978+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "link": "https://github.com/deepseek-ai/3FS",
       "stars": 0,
       "trend": 50,
@@ -858,23 +858,8 @@
     {
       "name": "reverse-api-engineer",
       "author": "kalil0321",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "link": "https://github.com/kalil0321/reverse-api-engineer",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-27"
-    },
-    {
-      "name": "fastrepl",
-      "author": "sponsors",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "link": "https://github.com/sponsors/fastrepl",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -889,10 +874,10 @@
       "date": "2026-12-27"
     },
     {
-      "name": "anarlog",
-      "author": "fastrepl",
+      "name": "fastrepl",
+      "author": "sponsors",
       "description": "real time face swap and one-click video deepfake with only a single image",
-      "link": "https://github.com/fastrepl/anarlog",
+      "link": "https://github.com/sponsors/fastrepl",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -904,10 +889,10 @@
       "date": "2026-12-27"
     },
     {
-      "name": "devin-ai-integration",
-      "author": "apps",
+      "name": "anarlog",
+      "author": "fastrepl",
       "description": "the LLM vulnerability scanner",
-      "link": "https://github.com/apps/devin-ai-integration",
+      "link": "https://github.com/fastrepl/anarlog",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -919,10 +904,25 @@
       "date": "2026-12-27"
     },
     {
-      "name": "agentic-awesome-skills",
-      "author": "sickn33",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "link": "https://github.com/sickn33/agentic-awesome-skills",
+      "name": "devin-ai-integration",
+      "author": "apps",
+      "description": "High performance self-hosted photo and video management solution.",
+      "link": "https://github.com/apps/devin-ai-integration",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-27"
+    },
+    {
+      "name": "mlflow",
+      "author": "mlflow",
+      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
+      "link": "https://github.com/mlflow/mlflow",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -934,10 +934,10 @@
       "date": "2026-12-27"
     },
     {
-      "name": "github-actions",
+      "name": "copilot-swe-agent",
       "author": "apps",
-      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
-      "link": "https://github.com/apps/github-actions",
+      "description": "GitHub热门AI项目，本周获得大量关注",
+      "link": "https://github.com/apps/copilot-swe-agent",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -964,24 +964,25 @@
     {
       "title": "开源项目: collections",
       "author": "@anonymous",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize p",
       "link": "https://github.com/collections",
       "tools": [
-        "GitHub"
+        "GitHub",
+        "LLM"
       ],
       "likes": 2046,
       "date": "2026-12-27"
     },
     {
-      "title": "开源项目: events",
-      "author": "@anonymous",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize p",
-      "link": "https://github.com/events",
+      "title": "开源项目: explore",
+      "author": "@sponsors",
+      "description": "the LLM vulnerability scanner",
+      "link": "https://github.com/sponsors/explore",
       "tools": [
         "GitHub",
         "LLM"
       ],
-      "likes": 2526,
+      "likes": 7510,
       "date": "2026-12-27"
     },
     {
