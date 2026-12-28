@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28 01:55:28",
+  "updatedAt": "2026-12-28 09:16:53",
   "news": [
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
@@ -798,7 +798,7 @@
     {
       "name": "OpenHack",
       "author": "openhackai",
-      "description": "📡 Your own AI-powered news radar. Generates daily briefings in English &amp; Chinese. | 用 AI 构建你专属的新闻雷达",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "link": "https://github.com/openhackai/OpenHack",
       "stars": 0,
       "trend": 50,
