@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-28 09:16:53",
+  "updatedAt": "2026-12-28 20:35:05",
   "news": [
+    {
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to st",
+      "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-28",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
       "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally,",
@@ -30,7 +39,7 @@
     },
     {
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the ",
+      "summary": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the ",
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "source": "TechCrunch-AI",
       "date": "2026-12-26",
@@ -83,11 +92,20 @@
       "tagText": "资讯"
     },
     {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-23",
+      "title": "Math Drama Is Officially the Sexiest Drama",
+      "summary": "In 2026, AI came for the mathematicians, raising the question: Is anyone safe?",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-has-made-math-spicy/",
+      "source": "Wired-AI",
+      "date": "2026-12-28",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "The Most Dangerous People on the Internet in 2026",
+      "summary": "From AI leaders to Iranian hackers, here are the figures who made life online scarier and more out of control this year.",
+      "link": "https://www.wired.com/story/the-most-dangerous-people-on-the-internet-in-2026/",
+      "source": "Wired-AI",
+      "date": "2026-12-28",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -142,24 +160,6 @@
       "link": "https://www.wired.com/story/expired-tired-wired-ai-religion/",
       "source": "Wired-AI",
       "date": "2026-12-24",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point",
-      "summary": "The conversation around artificial intelligence and higher education shouldn’t just be about cheating.",
-      "link": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-      "source": "Wired-AI",
-      "date": "2026-12-23",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
-      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defend",
-      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
-      "source": "Wired-AI",
-      "date": "2026-12-22",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -620,6 +620,15 @@
   ],
   "ecommerce": [
     {
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "content": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, alon",
+      "link": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "impact": "medium",
+      "impactText": "中",
+      "date": "2026-12-28"
+    },
+    {
       "title": "The Backroom: Looking at retail’s big picture in 2027 with Doug Stephens",
       "content": "The retail strategy consultant talks about why caring about more than just shareholders is good for business &mdash; and society at large.",
       "link": "https://www.retaildive.com/news/podcast-the-backroom-doug-stephens-2026-consumers-retailers-reflection/886341/",
@@ -768,8 +777,23 @@
     {
       "name": "explore",
       "author": "sponsors",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "link": "https://github.com/sponsors/explore",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "name": "developers",
+      "author": "trending",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "link": "https://github.com/trending/developers",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -796,25 +820,10 @@
       "date": "2026-12-28"
     },
     {
-      "name": "OpenHack",
-      "author": "openhackai",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "link": "https://github.com/openhackai/OpenHack",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "name": "Leonxlnx",
-      "author": "sponsors",
+      "name": "reverse-api-engineer",
+      "author": "kalil0321",
       "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-      "link": "https://github.com/sponsors/Leonxlnx",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -826,10 +835,10 @@
       "date": "2026-12-28"
     },
     {
-      "name": "Horizon",
-      "author": "Thysrael",
+      "name": "cinetic",
+      "author": "Leonxlnx",
       "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-      "link": "https://github.com/Thysrael/Horizon",
+      "link": "https://github.com/Leonxlnx/cinetic",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -843,7 +852,7 @@
     {
       "name": "3FS",
       "author": "deepseek-ai",
-      "description": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
       "link": "https://github.com/deepseek-ai/3FS",
       "stars": 0,
       "trend": 50,
@@ -856,16 +865,16 @@
       "date": "2026-12-28"
     },
     {
-      "name": "reverse-api-engineer",
-      "author": "kalil0321",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "link": "https://github.com/kalil0321/reverse-api-engineer",
+      "name": "OpenHack",
+      "author": "openhackai",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "link": "https://github.com/openhackai/OpenHack",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "Agent"
+          "name": "Vision"
         }
       ],
       "date": "2026-12-28"
@@ -891,14 +900,14 @@
     {
       "name": "anarlog",
       "author": "fastrepl",
-      "description": "real time face swap and one-click video deepfake with only a single image",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "link": "https://github.com/fastrepl/anarlog",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "Vision"
+          "name": "Agent"
         }
       ],
       "date": "2026-12-28"
@@ -906,8 +915,38 @@
     {
       "name": "devin-ai-integration",
       "author": "apps",
-      "description": "the LLM vulnerability scanner",
+      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
       "link": "https://github.com/apps/devin-ai-integration",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "name": "Vibe-Trading",
+      "author": "HKUDS",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "link": "https://github.com/HKUDS/Vibe-Trading",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-28"
+    },
+    {
+      "name": "hacksider",
+      "author": "sponsors",
+      "description": "the LLM vulnerability scanner",
+      "link": "https://github.com/sponsors/hacksider",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -917,39 +956,20 @@
         }
       ],
       "date": "2026-12-28"
-    },
-    {
-      "name": "agentic-awesome-skills",
-      "author": "sickn33",
-      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
-      "link": "https://github.com/sickn33/agentic-awesome-skills",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-28"
-    },
-    {
-      "name": "github-actions",
-      "author": "apps",
-      "description": "UI motion agent, a library of 66 crafted transitions, and skills that fit your workflow.",
-      "link": "https://github.com/apps/github-actions",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-28"
     }
   ],
   "agents": [
+    {
+      "title": "开源项目: opensearch.xml",
+      "author": "@anonymous",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "link": "https://github.com/opensearch.xml",
+      "tools": [
+        "GitHub"
+      ],
+      "likes": 2325,
+      "date": "2026-12-28"
+    },
     {
       "title": "开源项目: topics",
       "author": "@anonymous",
@@ -962,17 +982,6 @@
       "date": "2026-12-28"
     },
     {
-      "title": "开源项目: collections",
-      "author": "@anonymous",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "link": "https://github.com/collections",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 2046,
-      "date": "2026-12-28"
-    },
-    {
       "title": "开源项目: events",
       "author": "@anonymous",
       "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize p",
@@ -982,6 +991,17 @@
         "LLM"
       ],
       "likes": 2526,
+      "date": "2026-12-28"
+    },
+    {
+      "title": "开源项目: explore",
+      "author": "@sponsors",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "link": "https://github.com/sponsors/explore",
+      "tools": [
+        "GitHub"
+      ],
+      "likes": 7510,
       "date": "2026-12-28"
     },
     {
@@ -1190,19 +1210,6 @@
         "美团"
       ],
       "likes": 2650,
-      "date": "2026-12-28"
-    },
-    {
-      "title": "心理咨询师AI预约+回访系统",
-      "author": "@心理小林",
-      "description": "搭建AI预约提醒和课后回访系统，自动发送测评问卷并整理分析，客户留存率提升50%。",
-      "link": "https://dify.ai/",
-      "tools": [
-        "Dify",
-        "Coze",
-        "微信"
-      ],
-      "likes": 3940,
       "date": "2026-12-28"
     }
   ],
