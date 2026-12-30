@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-30 08:56:44",
+  "updatedAt": "2026-12-30 16:50:14",
   "news": [
+    {
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-30",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
       "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
@@ -83,11 +92,11 @@
       "tagText": "资讯"
     },
     {
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-27",
+      "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
+      "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
+      "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
+      "source": "Wired-AI",
+      "date": "2026-12-30",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -149,15 +158,6 @@
       "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
       "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
       "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "source": "Wired-AI",
-      "date": "2026-12-26",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "You’ll Need to Update Your Phone More Often Now",
-      "summary": "Thanks to AI tools accelerating the discovery of software flaws, Apple, Google, and other mobile OS makers are changing the nature of their updates. F",
-      "link": "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/",
       "source": "Wired-AI",
       "date": "2026-12-26",
       "tag": "trend",
@@ -783,7 +783,7 @@
     {
       "name": "developers",
       "author": "trending",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "link": "https://github.com/trending/developers",
       "stars": 0,
       "trend": 50,
@@ -796,10 +796,10 @@
       "date": "2026-12-30"
     },
     {
-      "name": "NOCA",
-      "author": "NVIDIA",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "link": "https://github.com/NVIDIA/NOCA",
+      "name": "agent-sprite-forge",
+      "author": "0x0funky",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "link": "https://github.com/0x0funky/agent-sprite-forge",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -813,23 +813,23 @@
     {
       "name": "reverse-api-engineer",
       "author": "kalil0321",
-      "description": "real time face swap and one-click video deepfake with only a single image",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "link": "https://github.com/kalil0321/reverse-api-engineer",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "Vision"
+          "name": "AI"
         }
       ],
       "date": "2026-12-30"
     },
     {
-      "name": "agent-sprite-forge",
-      "author": "0x0funky",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "link": "https://github.com/0x0funky/agent-sprite-forge",
+      "name": "NOCA",
+      "author": "NVIDIA",
+      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "link": "https://github.com/NVIDIA/NOCA",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -841,40 +841,10 @@
       "date": "2026-12-30"
     },
     {
-      "name": "hacksider",
-      "author": "sponsors",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "link": "https://github.com/sponsors/hacksider",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-30"
-    },
-    {
-      "name": "Deep-Live-Cam",
-      "author": "hacksider",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "link": "https://github.com/hacksider/Deep-Live-Cam",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-30"
-    },
-    {
-      "name": "Leonxlnx",
-      "author": "sponsors",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
-      "link": "https://github.com/sponsors/Leonxlnx",
+      "name": "ui-ux-pro-max-skill",
+      "author": "nextlevelbuilder",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -889,61 +859,91 @@
       "date": "2026-12-30"
     },
     {
-      "name": "cinetic",
-      "author": "Leonxlnx",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
-      "link": "https://github.com/Leonxlnx/cinetic",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-30"
-    },
-    {
-      "name": "GNM",
-      "author": "google",
-      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "link": "https://github.com/google/GNM",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-30"
-    },
-    {
-      "name": "mlflow",
-      "author": "mlflow",
+      "name": "Agent-Reach",
+      "author": "Panniantong",
       "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "link": "https://github.com/mlflow/mlflow",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-30"
-    },
-    {
-      "name": "copilot-swe-agent",
-      "author": "apps",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "link": "https://github.com/apps/copilot-swe-agent",
+      "link": "https://github.com/Panniantong/Agent-Reach",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
           "name": "Agent"
+        }
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "name": "MinerU",
+      "author": "opendatalab",
+      "description": "real time face swap and one-click video deepfake with only a single image",
+      "link": "https://github.com/opendatalab/MinerU",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Vision"
+        }
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "name": "github-actions",
+      "author": "apps",
+      "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)",
+      "link": "https://github.com/apps/github-actions",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Vision"
+        }
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "name": "dependabot",
+      "author": "apps",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "link": "https://github.com/apps/dependabot",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "name": "hacksider",
+      "author": "sponsors",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "link": "https://github.com/sponsors/hacksider",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-30"
+    },
+    {
+      "name": "Deep-Live-Cam",
+      "author": "hacksider",
+      "description": "GitHub热门AI项目，本周获得大量关注",
+      "link": "https://github.com/hacksider/Deep-Live-Cam",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
         }
       ],
       "date": "2026-12-30"
@@ -964,7 +964,7 @@
     {
       "title": "开源项目: manifest.json",
       "author": "@anonymous",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "link": "https://github.com/manifest.json",
       "tools": [
         "GitHub"
@@ -975,7 +975,7 @@
     {
       "title": "开源项目: explore",
       "author": "@anonymous",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees",
       "link": "https://github.com/explore",
       "tools": [
         "GitHub"
@@ -984,21 +984,21 @@
       "date": "2026-12-30"
     },
     {
-      "title": "开源项目: collections",
+      "title": "开源项目: topics",
       "author": "@anonymous",
-      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize p",
-      "link": "https://github.com/collections",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "link": "https://github.com/topics",
       "tools": [
         "GitHub",
         "LLM"
       ],
-      "likes": 2046,
+      "likes": 1697,
       "date": "2026-12-30"
     },
     {
       "title": "开源项目: events",
       "author": "@anonymous",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.",
+      "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), P",
       "link": "https://github.com/events",
       "tools": [
         "GitHub"
@@ -1009,7 +1009,7 @@
     {
       "title": "开源项目: explore",
       "author": "@sponsors",
-      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, rep",
       "link": "https://github.com/sponsors/explore",
       "tools": [
         "GitHub"
