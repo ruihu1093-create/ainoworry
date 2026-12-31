@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-31 11:53:16",
+  "updatedAt": "2026-12-31 19:27:22",
   "news": [
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch-AI",
+      "date": "2026-12-31",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
       "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
@@ -79,15 +88,6 @@
       "link": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
       "source": "TechCrunch-AI",
       "date": "2026-12-28",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally,",
-      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-27",
       "tag": "trend",
       "tagText": "资讯"
     },
