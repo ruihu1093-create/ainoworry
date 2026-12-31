@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31 03:22:59",
+  "updatedAt": "2026-12-31 11:53:16",
   "news": [
     {
       "title": "How to get the AI pop-ups in your Google Docs to go away",
@@ -92,6 +92,24 @@
       "tagText": "资讯"
     },
     {
+      "title": "WIRED’s 2026 News Quiz: From Robotic Ducks to Viral Raccoons",
+      "summary": "How closely did you follow along during what was an absolutely chaotic year in tech? Answer these 12 questions to find out.",
+      "link": "https://www.wired.com/story/expired-tired-wired-2026-news-quiz/",
+      "source": "Wired-AI",
+      "date": "2026-12-31",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "summary": "AI will likely be in the room to record and transcribe your next doctor’s appointment. Here’s what to know about the benefits, risks, and what your ri",
+      "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "source": "Wired-AI",
+      "date": "2026-12-31",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
+    {
       "title": "AI Agents Are Destroying Online Privacy in Entirely New Ways",
       "summary": "If you think targeted advertising is bad—wait until you see what happens when you ask AI agents to fix your life.",
       "link": "https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/",
@@ -142,24 +160,6 @@
       "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
       "source": "Wired-AI",
       "date": "2026-12-27",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "It’s Official. I’m a Widget Guy Now",
-      "summary": "After I used Anthropic’s Claude to generate multiple personalized widgets, my smartphone feels less like a collection of apps and more like my own spa",
-      "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/",
-      "source": "Wired-AI",
-      "date": "2026-12-27",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use",
-      "summary": "Level up your AI interactions, even if you’re not on a paid Gemini plan.",
-      "link": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/",
-      "source": "Wired-AI",
-      "date": "2026-12-26",
       "tag": "trend",
       "tagText": "资讯"
     },
@@ -798,53 +798,8 @@
     {
       "name": "agent-sprite-forge",
       "author": "0x0funky",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "link": "https://github.com/0x0funky/agent-sprite-forge",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-31"
-    },
-    {
-      "name": "reverse-api-engineer",
-      "author": "kalil0321",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "link": "https://github.com/kalil0321/reverse-api-engineer",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2026-12-31"
-    },
-    {
-      "name": "NOCA",
-      "author": "NVIDIA",
-      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "link": "https://github.com/NVIDIA/NOCA",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2026-12-31"
-    },
-    {
-      "name": "ui-ux-pro-max-skill",
-      "author": "nextlevelbuilder",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "link": "https://github.com/0x0funky/agent-sprite-forge",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -859,10 +814,10 @@
       "date": "2026-12-31"
     },
     {
-      "name": "Agent-Reach",
-      "author": "Panniantong",
-      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "link": "https://github.com/Panniantong/Agent-Reach",
+      "name": "reverse-api-engineer",
+      "author": "kalil0321",
+      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -876,14 +831,14 @@
     {
       "name": "MinerU",
       "author": "opendatalab",
-      "description": "real time face swap and one-click video deepfake with only a single image",
+      "description": "Autonomous Hacking Agent for Red Team",
       "link": "https://github.com/opendatalab/MinerU",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "Vision"
+          "name": "Agent"
         }
       ],
       "date": "2026-12-31"
@@ -891,12 +846,30 @@
     {
       "name": "github-actions",
       "author": "apps",
-      "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "link": "https://github.com/apps/github-actions",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Agent-Reach",
+      "author": "Panniantong",
+      "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)",
+      "link": "https://github.com/Panniantong/Agent-Reach",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        },
         {
           "name": "Vision"
         }
@@ -904,9 +877,54 @@
       "date": "2026-12-31"
     },
     {
+      "name": "cursor",
+      "author": "apps",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "link": "https://github.com/apps/cursor",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "name": "ai-pose-gallery-zh",
+      "author": "anhao",
+      "description": "Google's Operations Research tools:",
+      "link": "https://github.com/anhao/ai-pose-gallery-zh",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    {
+      "name": "linkedin-skills",
+      "author": "sergebulaev",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "link": "https://github.com/sergebulaev/linkedin-skills",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2026-12-31"
+    },
+    {
       "name": "dependabot",
       "author": "apps",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
       "link": "https://github.com/apps/dependabot",
       "stars": 0,
       "trend": 50,
@@ -919,33 +937,250 @@
       "date": "2026-12-31"
     },
     {
-      "name": "hacksider",
-      "author": "sponsors",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-      "link": "https://github.com/sponsors/hacksider",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
+      "name": "open-webui",
+      "author": "open-webui",
+      "description": "用户友好的AI聊天界面，支持Ollama、OpenAI等多种大模型后端本地部署",
+      "link": "https://github.com/open-webui/open-webui",
+      "stars": 89000,
+      "trend": 1200,
+      "forks": 8900,
       "tags": [
         {
-          "name": "Agent"
+          "name": "LLM"
+        },
+        {
+          "name": "UI"
         }
       ],
+      "icon": "🌐",
       "date": "2026-12-31"
     },
     {
-      "name": "Deep-Live-Cam",
-      "author": "hacksider",
-      "description": "GitHub热门AI项目，本周获得大量关注",
-      "link": "https://github.com/hacksider/Deep-Live-Cam",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
+      "name": "ollama",
+      "author": "ollama",
+      "description": "本地运行Llama、Mistral、Gemma等大模型最简便方式，一行命令启动",
+      "link": "https://github.com/ollama/ollama",
+      "stars": 128000,
+      "trend": 2300,
+      "forks": 11200,
       "tags": [
+        {
+          "name": "LLM"
+        },
+        {
+          "name": "Local"
+        }
+      ],
+      "icon": "🦙",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "dify",
+      "author": "langgenius",
+      "description": "开源LLM应用开发平台，可视化AI工作流编排与RAG管道构建",
+      "link": "https://github.com/langgenius/dify",
+      "stars": 82000,
+      "trend": 980,
+      "forks": 12100,
+      "tags": [
+        {
+          "name": "Agent"
+        },
+        {
+          "name": "RAG"
+        }
+      ],
+      "icon": "⚡",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "ComfyUI",
+      "author": "comfyanonymous",
+      "description": "强大的节点式图像AI生成工作流工具，支持SD、Flux等各类模型",
+      "link": "https://github.com/comfyanonymous/ComfyUI",
+      "stars": 65000,
+      "trend": 750,
+      "forks": 7300,
+      "tags": [
+        {
+          "name": "Image"
+        },
         {
           "name": "AI"
         }
       ],
+      "icon": "🎨",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "langchain",
+      "author": "langchain-ai",
+      "description": "构建LLM应用程序的核心框架，提供链式调用与Agent工具集成",
+      "link": "https://github.com/langchain-ai/langchain",
+      "stars": 96000,
+      "trend": 600,
+      "forks": 16000,
+      "tags": [
+        {
+          "name": "LLM"
+        },
+        {
+          "name": "Agent"
+        }
+      ],
+      "icon": "🔗",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "lobe-chat",
+      "author": "lobehub",
+      "description": "开源高性能AI聊天框架，支持多模型、插件系统与私有化部署",
+      "link": "https://github.com/lobehub/lobe-chat",
+      "stars": 51000,
+      "trend": 830,
+      "forks": 5600,
+      "tags": [
+        {
+          "name": "LLM"
+        },
+        {
+          "name": "UI"
+        }
+      ],
+      "icon": "💬",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "AutoGPT",
+      "author": "Significant-Gravitas",
+      "description": "自主AI代理平台，让GPT模型自动拆解任务并持续执行，Agent鼻祖项目",
+      "link": "https://github.com/Significant-Gravitas/AutoGPT",
+      "stars": 170000,
+      "trend": 500,
+      "forks": 44000,
+      "tags": [
+        {
+          "name": "Agent"
+        },
+        {
+          "name": "Auto"
+        }
+      ],
+      "icon": "🤖",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "vllm",
+      "author": "vllm-project",
+      "description": "高吞吐量LLM推理引擎，PagedAttention大幅提升GPU利用率与并发能力",
+      "link": "https://github.com/vllm-project/vllm",
+      "stars": 40000,
+      "trend": 920,
+      "forks": 6100,
+      "tags": [
+        {
+          "name": "Inference"
+        },
+        {
+          "name": "GPU"
+        }
+      ],
+      "icon": "🚀",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "stable-diffusion-webui",
+      "author": "AUTOMATIC1111",
+      "description": "Stable Diffusion Web界面，图像生成神器，支持海量LoRA和插件",
+      "link": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "stars": 145000,
+      "trend": 500,
+      "forks": 28000,
+      "tags": [
+        {
+          "name": "Image"
+        },
+        {
+          "name": "SD"
+        }
+      ],
+      "icon": "🌈",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "n8n",
+      "author": "n8n-io",
+      "description": "公平开源工作流自动化工具，支持AI集成，可自托管，支持500+应用",
+      "link": "https://github.com/n8n-io/n8n",
+      "stars": 48000,
+      "trend": 1100,
+      "forks": 7200,
+      "tags": [
+        {
+          "name": "Agent"
+        },
+        {
+          "name": "Automation"
+        }
+      ],
+      "icon": "🔄",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "LocalAI",
+      "author": "mudler",
+      "description": "免费开源的OpenAI API替代方案，支持本地运行各类LLM、图像、音频",
+      "link": "https://github.com/mudler/LocalAI",
+      "stars": 27000,
+      "trend": 650,
+      "forks": 3100,
+      "tags": [
+        {
+          "name": "Local"
+        },
+        {
+          "name": "API"
+        }
+      ],
+      "icon": "🏠",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "Flowise",
+      "author": "FlowiseAI",
+      "description": "拖拽式LangChain可视化构建工具，快速搭建AI应用无需写代码",
+      "link": "https://github.com/FlowiseAI/Flowise",
+      "stars": 33000,
+      "trend": 780,
+      "forks": 4200,
+      "tags": [
+        {
+          "name": "RAG"
+        },
+        {
+          "name": "UI"
+        }
+      ],
+      "icon": "🌊",
+      "date": "2026-12-31"
+    },
+    {
+      "name": "llama.cpp",
+      "author": "ggerganov",
+      "description": "C++实现的LLaMA推理引擎，支持CPU运行大模型，移动设备也可跑",
+      "link": "https://github.com/ggerganov/llama.cpp",
+      "stars": 72000,
+      "trend": 820,
+      "forks": 10500,
+      "tags": [
+        {
+          "name": "LLM"
+        },
+        {
+          "name": "CPU"
+        }
+      ],
+      "icon": "🦙",
       "date": "2026-12-31"
     }
   ],
@@ -975,7 +1210,7 @@
     {
       "title": "开源项目: explore",
       "author": "@anonymous",
-      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees",
+      "description": "Autonomous Hacking Agent for Red Team",
       "link": "https://github.com/explore",
       "tools": [
         "GitHub"
@@ -986,11 +1221,10 @@
     {
       "title": "开源项目: topics",
       "author": "@anonymous",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "link": "https://github.com/topics",
       "tools": [
-        "GitHub",
-        "LLM"
+        "GitHub"
       ],
       "likes": 1697,
       "date": "2026-12-31"
@@ -998,7 +1232,7 @@
     {
       "title": "开源项目: events",
       "author": "@anonymous",
-      "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), P",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own ",
       "link": "https://github.com/events",
       "tools": [
         "GitHub"
