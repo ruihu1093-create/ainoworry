@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2027-01-01 17:54:34",
+  "updatedAt": "2027-01-01 23:12:19",
   "news": [
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take s",
+      "link": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch-AI",
+      "date": "2027-01-01",
+      "tag": "trend",
+      "tagText": "资讯"
+    },
     {
       "title": "AI is coming up with math that even experts find strange",
       "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
@@ -77,15 +86,6 @@
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for peopl",
       "link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "source": "TechCrunch-AI",
-      "date": "2026-12-28",
-      "tag": "trend",
-      "tagText": "资讯"
-    },
-    {
-      "title": "Can a word-guessing game keep AI under control?",
-      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-      "link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
       "source": "TechCrunch-AI",
       "date": "2026-12-28",
       "tag": "trend",
@@ -768,7 +768,7 @@
     {
       "name": "explore",
       "author": "sponsors",
-      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
       "link": "https://github.com/sponsors/explore",
       "stars": 0,
       "trend": 50,
