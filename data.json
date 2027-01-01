@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01 09:13:55",
+  "updatedAt": "2027-01-01 17:54:34",
   "news": [
     {
       "title": "AI is coming up with math that even experts find strange",
@@ -768,14 +768,14 @@
     {
       "name": "explore",
       "author": "sponsors",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot and Tiled.",
       "link": "https://github.com/sponsors/explore",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "AI"
+          "name": "Agent"
         }
       ],
       "date": "2027-01-01"
@@ -783,14 +783,14 @@
     {
       "name": "developers",
       "author": "trending",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "link": "https://github.com/trending/developers",
       "stars": 0,
       "trend": 50,
       "forks": 10,
       "tags": [
         {
-          "name": "Agent"
+          "name": "AI"
         }
       ],
       "date": "2027-01-01"
@@ -814,21 +814,6 @@
       "date": "2027-01-01"
     },
     {
-      "name": "reverse-api-engineer",
-      "author": "kalil0321",
-      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "link": "https://github.com/kalil0321/reverse-api-engineer",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2027-01-01"
-    },
-    {
       "name": "MinerU",
       "author": "opendatalab",
       "description": "Autonomous Hacking Agent for Red Team",
@@ -846,8 +831,38 @@
     {
       "name": "github-actions",
       "author": "apps",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "link": "https://github.com/apps/github-actions",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Agent"
+        }
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "name": "reverse-api-engineer",
+      "author": "kalil0321",
+      "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)",
+      "link": "https://github.com/kalil0321/reverse-api-engineer",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "Vision"
+        }
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "name": "Decepticon",
+      "author": "BitterSecurity",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "link": "https://github.com/BitterSecurity/Decepticon",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -861,7 +876,7 @@
     {
       "name": "Agent-Reach",
       "author": "Panniantong",
-      "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume &amp; Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI &amp; ComfyUI Studio (中文 / EN / ไทย)",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "link": "https://github.com/Panniantong/Agent-Reach",
       "stars": 0,
       "trend": 50,
@@ -869,24 +884,6 @@
       "tags": [
         {
           "name": "Agent"
-        },
-        {
-          "name": "Vision"
-        }
-      ],
-      "date": "2027-01-01"
-    },
-    {
-      "name": "ui-ux-pro-max-skill",
-      "author": "nextlevelbuilder",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
-      "link": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
         }
       ],
       "date": "2027-01-01"
@@ -894,7 +891,7 @@
     {
       "name": "ai-pose-gallery-zh",
       "author": "anhao",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
       "link": "https://github.com/anhao/ai-pose-gallery-zh",
       "stars": 0,
       "trend": 50,
@@ -907,24 +904,9 @@
       "date": "2027-01-01"
     },
     {
-      "name": "dependabot",
-      "author": "apps",
-      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "link": "https://github.com/apps/dependabot",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "Agent"
-        }
-      ],
-      "date": "2027-01-01"
-    },
-    {
       "name": "raea",
       "author": "shinyobjectz",
-      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "link": "https://github.com/shinyobjectz/raea",
       "stars": 0,
       "trend": 50,
@@ -932,6 +914,24 @@
       "tags": [
         {
           "name": "Agent"
+        },
+        {
+          "name": "RAG"
+        }
+      ],
+      "date": "2027-01-01"
+    },
+    {
+      "name": "dependabot",
+      "author": "apps",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "link": "https://github.com/apps/dependabot",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
         }
       ],
       "date": "2027-01-01"
@@ -1188,7 +1188,7 @@
     {
       "title": "开源项目: opensearch.xml",
       "author": "@anonymous",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the ",
       "link": "https://github.com/opensearch.xml",
       "tools": [
         "GitHub"
@@ -1199,7 +1199,7 @@
     {
       "title": "开源项目: manifest.json",
       "author": "@anonymous",
-      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
       "link": "https://github.com/manifest.json",
       "tools": [
         "GitHub"
@@ -1210,7 +1210,7 @@
     {
       "title": "开源项目: explore",
       "author": "@anonymous",
-      "description": "Autonomous Hacking Agent for Red Team",
+      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees",
       "link": "https://github.com/explore",
       "tools": [
         "GitHub"
@@ -1221,7 +1221,7 @@
     {
       "title": "开源项目: topics",
       "author": "@anonymous",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), P",
       "link": "https://github.com/topics",
       "tools": [
         "GitHub"
@@ -1230,25 +1230,14 @@
       "date": "2027-01-01"
     },
     {
-      "title": "开源项目: events",
+      "title": "开源项目: collections",
       "author": "@anonymous",
       "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own ",
-      "link": "https://github.com/events",
+      "link": "https://github.com/collections",
       "tools": [
         "GitHub"
       ],
-      "likes": 2526,
-      "date": "2027-01-01"
-    },
-    {
-      "title": "开源项目: explore",
-      "author": "@sponsors",
-      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, rep",
-      "link": "https://github.com/sponsors/explore",
-      "tools": [
-        "GitHub"
-      ],
-      "likes": 7510,
+      "likes": 2046,
       "date": "2027-01-01"
     },
     {
@@ -1431,6 +1420,19 @@
         "Python"
       ],
       "likes": 6300,
+      "date": "2027-01-01"
+    },
+    {
+      "title": "旅游博主AI生成攻略，月入10万",
+      "author": "@背包不停歇",
+      "description": "旅行时用AI实时生成攻略草稿，回来后快速润色发布，内容产量提升5倍，广告收入大幅增长。",
+      "link": "https://www.perplexity.ai/",
+      "tools": [
+        "Perplexity",
+        "Kimi",
+        "剪映"
+      ],
+      "likes": 18500,
       "date": "2027-01-01"
     }
   ],
