@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02 04:40:38",
+  "updatedAt": "2027-01-02 11:55:55",
   "news": [
     {
       "title": "How to regain control of your feed if you’re sticking with social media",
@@ -814,10 +814,10 @@
       "date": "2027-01-02"
     },
     {
-      "name": "MinerU",
-      "author": "opendatalab",
+      "name": "Horizon",
+      "author": "Thysrael",
       "description": "Autonomous Hacking Agent for Red Team",
-      "link": "https://github.com/opendatalab/MinerU",
+      "link": "https://github.com/Thysrael/Horizon",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -831,8 +831,23 @@
     {
       "name": "github-actions",
       "author": "apps",
-      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "link": "https://github.com/apps/github-actions",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2027-01-02"
+    },
+    {
+      "name": "Decepticon",
+      "author": "BitterSecurity",
+      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "link": "https://github.com/BitterSecurity/Decepticon",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -859,24 +874,9 @@
       "date": "2027-01-02"
     },
     {
-      "name": "Decepticon",
-      "author": "BitterSecurity",
-      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "link": "https://github.com/BitterSecurity/Decepticon",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2027-01-02"
-    },
-    {
       "name": "Agent-Reach",
       "author": "Panniantong",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
       "link": "https://github.com/Panniantong/Agent-Reach",
       "stars": 0,
       "trend": 50,
@@ -884,6 +884,9 @@
       "tags": [
         {
           "name": "Agent"
+        },
+        {
+          "name": "Audio"
         }
       ],
       "date": "2027-01-02"
@@ -891,23 +894,8 @@
     {
       "name": "ai-pose-gallery-zh",
       "author": "anhao",
-      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "link": "https://github.com/anhao/ai-pose-gallery-zh",
-      "stars": 0,
-      "trend": 50,
-      "forks": 10,
-      "tags": [
-        {
-          "name": "AI"
-        }
-      ],
-      "date": "2027-01-02"
-    },
-    {
-      "name": "raea",
-      "author": "shinyobjectz",
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
-      "link": "https://github.com/shinyobjectz/raea",
+      "link": "https://github.com/anhao/ai-pose-gallery-zh",
       "stars": 0,
       "trend": 50,
       "forks": 10,
@@ -922,9 +910,24 @@
       "date": "2027-01-02"
     },
     {
+      "name": "linkedin-skills",
+      "author": "sergebulaev",
+      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "link": "https://github.com/sergebulaev/linkedin-skills",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
+      "tags": [
+        {
+          "name": "AI"
+        }
+      ],
+      "date": "2027-01-02"
+    },
+    {
       "name": "dependabot",
       "author": "apps",
-      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
       "link": "https://github.com/apps/dependabot",
       "stars": 0,
       "trend": 50,
@@ -937,250 +940,18 @@
       "date": "2027-01-02"
     },
     {
-      "name": "open-webui",
-      "author": "open-webui",
-      "description": "用户友好的AI聊天界面，支持Ollama、OpenAI等多种大模型后端本地部署",
-      "link": "https://github.com/open-webui/open-webui",
-      "stars": 89000,
-      "trend": 1200,
-      "forks": 8900,
+      "name": "maigret",
+      "author": "soxoj",
+      "description": "GitHub热门AI项目，本周获得大量关注",
+      "link": "https://github.com/soxoj/maigret",
+      "stars": 0,
+      "trend": 50,
+      "forks": 10,
       "tags": [
-        {
-          "name": "LLM"
-        },
-        {
-          "name": "UI"
-        }
-      ],
-      "icon": "🌐",
-      "date": "2027-01-02"
-    },
-    {
-      "name": "ollama",
-      "author": "ollama",
-      "description": "本地运行Llama、Mistral、Gemma等大模型最简便方式，一行命令启动",
-      "link": "https://github.com/ollama/ollama",
-      "stars": 128000,
-      "trend": 2300,
-      "forks": 11200,
-      "tags": [
-        {
-          "name": "LLM"
-        },
-        {
-          "name": "Local"
-        }
-      ],
-      "icon": "🦙",
-      "date": "2027-01-02"
-    },
-    {
-      "name": "dify",
-      "author": "langgenius",
-      "description": "开源LLM应用开发平台，可视化AI工作流编排与RAG管道构建",
-      "link": "https://github.com/langgenius/dify",
-      "stars": 82000,
-      "trend": 980,
-      "forks": 12100,
-      "tags": [
-        {
-          "name": "Agent"
-        },
-        {
-          "name": "RAG"
-        }
-      ],
-      "icon": "⚡",
-      "date": "2027-01-02"
-    },
-    {
-      "name": "ComfyUI",
-      "author": "comfyanonymous",
-      "description": "强大的节点式图像AI生成工作流工具，支持SD、Flux等各类模型",
-      "link": "https://github.com/comfyanonymous/ComfyUI",
-      "stars": 65000,
-      "trend": 750,
-      "forks": 7300,
-      "tags": [
-        {
-          "name": "Image"
-        },
         {
           "name": "AI"
         }
       ],
-      "icon": "🎨",
-      "date": "2027-01-02"
-    },
-    {
-      "name": "langchain",
-      "author": "langchain-ai",
-      "description": "构建LLM应用程序的核心框架，提供链式调用与Agent工具集成",
-      "link": "https://github.com/langchain-ai/langchain",
-      "stars": 96000,
-      "trend": 600,
-      "forks": 16000,
-      "tags": [
-        {
-          "name": "LLM"
-        },
-        {
-          "name": "Agent"
-        }
-      ],
-      "icon": "🔗",
-      "date": "2027-01-02"
-    },
-    {
-      "name": "lobe-chat",
-      "author": "lobehub",
-      "description": "开源高性能AI聊天框架，支持多模型、插件系统与私有化部署",
-      "link": "https://github.com/lobehub/lobe-chat",
-      "stars": 51000,
-      "trend": 830,
-      "forks": 5600,
-      "tags": [
-        {
-          "name": "LLM"
-        },
-        {
-          "name": "UI"
-        }
-      ],
-      "icon": "💬",
-      "date": "2027-01-02"
-    },
-    {
-      "name": "AutoGPT",
-      "author": "Significant-Gravitas",
-      "description": "自主AI代理平台，让GPT模型自动拆解任务并持续执行，Agent鼻祖项目",
-      "link": "https://github.com/Significant-Gravitas/AutoGPT",
-      "stars": 170000,
-      "trend": 500,
-      "forks": 44000,
-      "tags": [
-        {
-          "name": "Agent"
-        },
-        {
-          "name": "Auto"
-        }
-      ],
-      "icon": "🤖",
-      "date": "2027-01-02"
-    },
-    {
-      "name": "vllm",
-      "author": "vllm-project",
-      "description": "高吞吐量LLM推理引擎，PagedAttention大幅提升GPU利用率与并发能力",
-      "link": "https://github.com/vllm-project/vllm",
-      "stars": 40000,
-      "trend": 920,
-      "forks": 6100,
-      "tags": [
-        {
-          "name": "Inference"
-        },
-        {
-          "name": "GPU"
-        }
-      ],
-      "icon": "🚀",
-      "date": "2027-01-02"
-    },
-    {
-      "name": "stable-diffusion-webui",
-      "author": "AUTOMATIC1111",
-      "description": "Stable Diffusion Web界面，图像生成神器，支持海量LoRA和插件",
-      "link": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
-      "stars": 145000,
-      "trend": 500,
-      "forks": 28000,
-      "tags": [
-        {
-          "name": "Image"
-        },
-        {
-          "name": "SD"
-        }
-      ],
-      "icon": "🌈",
-      "date": "2027-01-02"
-    },
-    {
-      "name": "n8n",
-      "author": "n8n-io",
-      "description": "公平开源工作流自动化工具，支持AI集成，可自托管，支持500+应用",
-      "link": "https://github.com/n8n-io/n8n",
-      "stars": 48000,
-      "trend": 1100,
-      "forks": 7200,
-      "tags": [
-        {
-          "name": "Agent"
-        },
-        {
-          "name": "Automation"
-        }
-      ],
-      "icon": "🔄",
-      "date": "2027-01-02"
-    },
-    {
-      "name": "LocalAI",
-      "author": "mudler",
-      "description": "免费开源的OpenAI API替代方案，支持本地运行各类LLM、图像、音频",
-      "link": "https://github.com/mudler/LocalAI",
-      "stars": 27000,
-      "trend": 650,
-      "forks": 3100,
-      "tags": [
-        {
-          "name": "Local"
-        },
-        {
-          "name": "API"
-        }
-      ],
-      "icon": "🏠",
-      "date": "2027-01-02"
-    },
-    {
-      "name": "Flowise",
-      "author": "FlowiseAI",
-      "description": "拖拽式LangChain可视化构建工具，快速搭建AI应用无需写代码",
-      "link": "https://github.com/FlowiseAI/Flowise",
-      "stars": 33000,
-      "trend": 780,
-      "forks": 4200,
-      "tags": [
-        {
-          "name": "RAG"
-        },
-        {
-          "name": "UI"
-        }
-      ],
-      "icon": "🌊",
-      "date": "2027-01-02"
-    },
-    {
-      "name": "llama.cpp",
-      "author": "ggerganov",
-      "description": "C++实现的LLaMA推理引擎，支持CPU运行大模型，移动设备也可跑",
-      "link": "https://github.com/ggerganov/llama.cpp",
-      "stars": 72000,
-      "trend": 820,
-      "forks": 10500,
-      "tags": [
-        {
-          "name": "LLM"
-        },
-        {
-          "name": "CPU"
-        }
-      ],
-      "icon": "🦙",
       "date": "2027-01-02"
     }
   ],
@@ -1210,7 +981,7 @@
     {
       "title": "开源项目: explore",
       "author": "@anonymous",
-      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own ",
       "link": "https://github.com/explore",
       "tools": [
         "GitHub"
@@ -1221,7 +992,7 @@
     {
       "title": "开源项目: topics",
       "author": "@anonymous",
-      "description": "Open-source AI Character Reference Workbench &amp; ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), P",
+      "description": "Give your AI agent eyes to see the entire internet. Read &amp; search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees",
       "link": "https://github.com/topics",
       "tools": [
         "GitHub"
@@ -1230,14 +1001,14 @@
       "date": "2027-01-02"
     },
     {
-      "title": "开源项目: collections",
-      "author": "@anonymous",
-      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own ",
-      "link": "https://github.com/collections",
+      "title": "开源项目: explore",
+      "author": "@sponsors",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and ",
+      "link": "https://github.com/sponsors/explore",
       "tools": [
         "GitHub"
       ],
-      "likes": 2046,
+      "likes": 7510,
       "date": "2027-01-02"
     },
     {
